@@ -6,8 +6,8 @@
    "name": "拓维信息",
    "price": 30.7,
    "pct": 10.0,
-   "amt_yi": 89.4,
-   "turnover": 26.30952,
+   "amt_yi": 89.6,
+   "turnover": 26.3805,
    "g60": 16.86,
    "pe": null,
    "main_net": 0,
@@ -21,50 +21,22 @@
    "concepts": [
     {
      "name": "华为欧拉",
-     "pct": 7.03
-    },
-    {
-     "name": "华为昇腾",
-     "pct": 6.93
-    }
-   ]
-  },
-  {
-   "code": "688629",
-   "name": "华丰科技",
-   "price": 150.32,
-   "pct": 14.66,
-   "amt_yi": 58.1,
-   "turnover": 8.84834,
-   "g60": 15.21,
-   "pe": null,
-   "main_net": 0,
-   "score": 70,
-   "parts": [
-    40,
-    0,
-    15,
-    15
-   ],
-   "concepts": [
-    {
-     "name": "华为昇腾",
      "pct": 6.94
     },
     {
-     "name": "铜缆高速连接",
-     "pct": 3.81
+     "name": "华为昇腾",
+     "pct": 6.84
     }
    ]
   },
   {
    "code": "300339",
    "name": "润和软件",
-   "price": 46.21,
-   "pct": 16.37,
-   "amt_yi": 57.8,
-   "turnover": 17.53384,
-   "g60": 24.62,
+   "price": 44.6,
+   "pct": 12.31,
+   "amt_yi": 62.7,
+   "turnover": 18.93628,
+   "g60": 20.28,
    "pe": null,
    "main_net": 0,
    "score": 70,
@@ -77,22 +49,22 @@
    "concepts": [
     {
      "name": "华为欧拉",
-     "pct": 7.01
+     "pct": 6.95
     },
     {
      "name": "华为昇腾",
-     "pct": 6.94
+     "pct": 6.84
     }
    ]
   },
   {
    "code": "688820",
    "name": "盛合晶微",
-   "price": 164.1,
-   "pct": 9.25,
-   "amt_yi": 56.7,
-   "turnover": 19.5821,
-   "g60": 26.77,
+   "price": 163.4,
+   "pct": 8.79,
+   "amt_yi": 60.6,
+   "turnover": 20.86933,
+   "g60": 26.23,
    "pe": null,
    "main_net": 0,
    "score": 70,
@@ -105,22 +77,22 @@
    "concepts": [
     {
      "name": "先进封装",
-     "pct": 3.41
+     "pct": 3.34
     },
     {
      "name": "最近多板",
-     "pct": 3.13
+     "pct": 3.08
     }
    ]
   },
   {
-   "code": "688981",
-   "name": "中芯国际",
-   "price": 133.23,
-   "pct": 1.7,
-   "amt_yi": 51.7,
-   "turnover": 1.95536,
-   "g60": 5.65,
+   "code": "688629",
+   "name": "华丰科技",
+   "price": 150.82,
+   "pct": 15.04,
+   "amt_yi": 60.1,
+   "turnover": 9.1362,
+   "g60": 15.6,
    "pe": null,
    "main_net": 0,
    "score": 70,
@@ -132,51 +104,79 @@
    ],
    "concepts": [
     {
-     "name": "存储芯片",
-     "pct": 3.09
+     "name": "华为昇腾",
+     "pct": 6.83
     },
     {
+     "name": "铜缆高速连接",
+     "pct": 3.79
+    }
+   ]
+  },
+  {
+   "code": "688981",
+   "name": "中芯国际",
+   "price": 132.74,
+   "pct": 1.33,
+   "amt_yi": 56.1,
+   "turnover": 2.12004,
+   "g60": 5.26,
+   "pe": null,
+   "main_net": 0,
+   "score": 70,
+   "parts": [
+    40,
+    0,
+    15,
+    15
+   ],
+   "concepts": [
+    {
      "name": "半导体",
-     "pct": 3.0
+     "pct": 2.98
+    },
+    {
+     "name": "存储芯片",
+     "pct": 2.95
     }
    ]
   },
   {
    "code": "600519",
    "name": "贵州茅台",
-   "price": 1490.09,
-   "pct": 0.61,
-   "amt_yi": 47.4,
-   "turnover": 0.25621,
-   "g60": 14.66,
+   "price": 1486.93,
+   "pct": 0.4,
+   "amt_yi": 51.7,
+   "turnover": 0.2796,
+   "g60": 14.42,
    "pe": null,
    "main_net": 0,
-   "score": 66,
+   "score": 70,
    "parts": [
     40,
     0,
     15,
-    11
+    15
    ],
    "concepts": [
     {
      "name": "白酒Ⅱ",
-     "pct": 2.94
+     "pct": 2.33
     },
     {
      "name": "白酒Ⅲ",
-     "pct": 2.94
+     "pct": 2.33
     }
    ]
   },
   {
    "code": "301236",
    "name": "软通动力",
-   "price": 41.8,
-   "pct": 10.44,
-   "amt_yi": 29.0,
-   "turnover": 8.27822,
-   "g60": 9.37,
+   "price": 40.99,
+   "pct": 8.3,
+   "amt_yi": 31.4,
+   "turnover": 8.94541,
+   "g60": 7.25,
    "pe": null,
    "main_net": 0,
    "score": 66,
@@ -189,22 +189,22 @@
    "concepts": [
     {
      "name": "华为欧拉",
-     "pct": 7.07
+     "pct": 6.93
     },
     {
      "name": "华为昇腾",
-     "pct": 6.95
+     "pct": 6.84
     }
    ]
   },
   {
    "code": "300666",
    "name": "江丰电子",
-   "price": 231.68,
-   "pct": 3.23,
-   "amt_yi": 26.6,
-   "turnover": 5.25354,
-   "g60": 1.25,
+   "price": 230.19,
+   "pct": 2.56,
+   "amt_yi": 28.7,
+   "turnover": 5.65471,
+   "g60": 0.6,
    "pe": null,
    "main_net": 0,
    "score": 66,
@@ -216,12 +216,12 @@
    ],
    "concepts": [
     {
-     "name": "半导体材料",
-     "pct": 3.36
+     "name": "华为概念",
+     "pct": 3.22
     },
     {
-     "name": "华为概念",
-     "pct": 3.35
+     "name": "半导体材料",
+     "pct": 2.97
     }
    ]
   },
@@ -230,8 +230,8 @@
    "name": "四川长虹",
    "price": 7.61,
    "pct": 9.97,
-   "amt_yi": 26.5,
-   "turnover": 7.9075,
+   "amt_yi": 26.7,
+   "turnover": 7.94736,
    "g60": 6.88,
    "pe": null,
    "main_net": 0,
@@ -245,22 +245,22 @@
    "concepts": [
     {
      "name": "信创",
-     "pct": 4.76
+     "pct": 4.66
     },
     {
      "name": "黑色家电",
-     "pct": 4.13
+     "pct": 4.08
     }
    ]
   },
   {
    "code": "688535",
    "name": "华海诚科",
-   "price": 108.83,
-   "pct": 10.38,
-   "amt_yi": 22.9,
-   "turnover": 15.33069,
-   "g60": 8.4,
+   "price": 107.22,
+   "pct": 8.74,
+   "amt_yi": 24.3,
+   "turnover": 16.25705,
+   "g60": 6.79,
    "pe": null,
    "main_net": 0,
    "score": 66,
@@ -273,22 +273,22 @@
    "concepts": [
     {
      "name": "先进封装",
-     "pct": 3.49
+     "pct": 3.32
     },
     {
-     "name": "半导体材料",
-     "pct": 3.4
+     "name": "高带宽内存",
+     "pct": 3.11
     }
    ]
   },
   {
    "code": "300613",
    "name": "富瀚微",
-   "price": 90.66,
-   "pct": 1.89,
-   "amt_yi": 22.4,
-   "turnover": 11.24854,
-   "g60": 15.52,
+   "price": 91.81,
+   "pct": 3.18,
+   "amt_yi": 23.9,
+   "turnover": 12.03442,
+   "g60": 16.99,
    "pe": null,
    "main_net": 0,
    "score": 66,
@@ -301,22 +301,22 @@
    "concepts": [
     {
      "name": "鸿蒙概念",
-     "pct": 4.0
+     "pct": 3.78
     },
     {
      "name": "智慧城市",
-     "pct": 3.63
+     "pct": 3.47
     }
    ]
   },
   {
    "code": "300047",
    "name": "天源迪科",
-   "price": 11.72,
-   "pct": 6.16,
-   "amt_yi": 19.3,
-   "turnover": 29.38223,
-   "g60": 21.7,
+   "price": 11.64,
+   "pct": 5.43,
+   "amt_yi": 20.0,
+   "turnover": 30.32246,
+   "g60": 20.87,
    "pe": null,
    "main_net": 0,
    "score": 62,
@@ -329,22 +329,22 @@
    "concepts": [
     {
      "name": "华为欧拉",
-     "pct": 7.12
+     "pct": 6.92
     },
     {
      "name": "华为昇腾",
-     "pct": 6.98
+     "pct": 6.82
     }
    ]
   },
   {
    "code": "000823",
    "name": "超声电子",
-   "price": 23.99,
-   "pct": -1.03,
-   "amt_yi": 36.5,
-   "turnover": 25.78701,
-   "g60": 55.68,
+   "price": 23.93,
+   "pct": -1.28,
+   "amt_yi": 38.7,
+   "turnover": 27.28175,
+   "g60": 55.29,
    "pe": null,
    "main_net": 0,
    "score": 61,
@@ -357,50 +357,22 @@
    "concepts": [
     {
      "name": "参股银行",
-     "pct": 0.41
+     "pct": 0.33
     },
     {
      "name": "央国企改革",
-     "pct": 0.73
-    }
-   ]
-  },
-  {
-   "code": "301316",
-   "name": "慧博云通",
-   "price": 52.9,
-   "pct": 3.1,
-   "amt_yi": 32.0,
-   "turnover": 15.68978,
-   "g60": 41.14,
-   "pe": null,
-   "main_net": 0,
-   "score": 61,
-   "parts": [
-    40,
-    0,
-    10,
-    11
-   ],
-   "concepts": [
-    {
-     "name": "IT服务Ⅱ",
-     "pct": 5.03
-    },
-    {
-     "name": "IT服务Ⅲ",
-     "pct": 5.03
+     "pct": 0.63
     }
    ]
   },
   {
    "code": "688836",
    "name": "宇树科技",
-   "price": 761.9,
-   "pct": 2.17,
-   "amt_yi": 31.5,
-   "turnover": 13.59912,
-   "g60": 33.41,
+   "price": 765.8,
+   "pct": 2.7,
+   "amt_yi": 33.8,
+   "turnover": 14.60743,
+   "g60": 34.09,
    "pe": null,
    "main_net": 0,
    "score": 61,
@@ -413,11 +385,39 @@
    "concepts": [
     {
      "name": "人工智能",
-     "pct": 2.72
+     "pct": 2.55
     },
     {
      "name": "高市盈率",
-     "pct": 2.42
+     "pct": 2.23
+    }
+   ]
+  },
+  {
+   "code": "301316",
+   "name": "慧博云通",
+   "price": 52.38,
+   "pct": 2.09,
+   "amt_yi": 33.5,
+   "turnover": 16.4138,
+   "g60": 39.75,
+   "pe": null,
+   "main_net": 0,
+   "score": 61,
+   "parts": [
+    40,
+    0,
+    10,
+    11
+   ],
+   "concepts": [
+    {
+     "name": "IT服务Ⅲ",
+     "pct": 4.83
+    },
+    {
+     "name": "IT服务Ⅱ",
+     "pct": 4.81
     }
    ]
   }
@@ -425,7 +425,7 @@
  "meta": {
   "name": "综合评分策略",
   "pool": 150,
-  "scored": 42,
+  "scored": 43,
   "rule": "成交额前150 → 60日涨幅为正预筛 → 逐只K线算 趋势40+资金30+动量15+活跃15",
   "source": "本地库 quant.db（新浪管线）",
   "fund_flow": "缺失(资金项降级为0)"
