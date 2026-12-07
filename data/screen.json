@@ -4,39 +4,151 @@
   {
    "code": "000066",
    "name": "中国长城",
-   "price": 14.7,
-   "pct": 3.74,
-   "amt_yi": 12.4,
-   "turnover": 2.64602,
-   "g60": 3.3,
+   "price": 15.18,
+   "pct": 7.13,
+   "amt_yi": 54.9,
+   "turnover": 11.33216,
+   "g60": 6.68,
    "pe": null,
    "main_net": 0,
-   "score": 62,
+   "score": 70,
    "parts": [
     40,
     0,
     15,
-    7
+    15
    ],
    "concepts": [
     {
      "name": "昨日首板",
-     "pct": 1.85
+     "pct": 1.18
     },
     {
      "name": "昨日涨停",
-     "pct": 1.45
+     "pct": 1.11
     }
    ]
   },
   {
    "code": "000034",
    "name": "神州数码",
-   "price": 30.16,
-   "pct": 5.05,
-   "amt_yi": 10.4,
-   "turnover": 4.08228,
-   "g60": 28.56,
+   "price": 29.9,
+   "pct": 4.14,
+   "amt_yi": 35.6,
+   "turnover": 14.13926,
+   "g60": 27.45,
+   "pe": null,
+   "main_net": 0,
+   "score": 66,
+   "parts": [
+    40,
+    0,
+    15,
+    11
+   ],
+   "concepts": [
+    {
+     "name": "腾讯概念",
+     "pct": 1.24
+    },
+    {
+     "name": "华为海思",
+     "pct": 1.23
+    }
+   ]
+  },
+  {
+   "code": "002261",
+   "name": "拓维信息",
+   "price": 32.5,
+   "pct": 0.43,
+   "amt_yi": 35.2,
+   "turnover": 9.59753,
+   "g60": 27.55,
+   "pe": null,
+   "main_net": 0,
+   "score": 66,
+   "parts": [
+    40,
+    0,
+    15,
+    11
+   ],
+   "concepts": [
+    {
+     "name": "在线教育",
+     "pct": 1.07
+    },
+    {
+     "name": "鸿蒙概念",
+     "pct": 0.91
+    }
+   ]
+  },
+  {
+   "code": "000062",
+   "name": "深圳华强",
+   "price": 29.34,
+   "pct": 10.01,
+   "amt_yi": 24.4,
+   "turnover": 8.33707,
+   "g60": 23.43,
+   "pe": null,
+   "main_net": 0,
+   "score": 66,
+   "parts": [
+    40,
+    0,
+    15,
+    11
+   ],
+   "concepts": [
+    {
+     "name": "华为海思",
+     "pct": 1.26
+    },
+    {
+     "name": "内贸流通",
+     "pct": 1.11
+    }
+   ]
+  },
+  {
+   "code": "002268",
+   "name": "电科网安",
+   "price": 18.11,
+   "pct": 7.1,
+   "amt_yi": 20.2,
+   "turnover": 13.06674,
+   "g60": 27.36,
+   "pe": null,
+   "main_net": 0,
+   "score": 66,
+   "parts": [
+    40,
+    0,
+    15,
+    11
+   ],
+   "concepts": [
+    {
+     "name": "IPv6",
+     "pct": 2.0
+    },
+    {
+     "name": "鸿蒙概念",
+     "pct": 0.93
+    }
+   ]
+  },
+  {
+   "code": "688629",
+   "name": "华丰科技",
+   "price": 144.54,
+   "pct": -1.81,
+   "amt_yi": 20.0,
+   "turnover": 2.91664,
+   "g60": 18.09,
    "pe": null,
    "main_net": 0,
    "score": 62,
@@ -48,376 +160,264 @@
    ],
    "concepts": [
     {
-     "name": "内贸流通",
-     "pct": 0.56
+     "name": "国防军工",
+     "pct": -1.77
     },
     {
-     "name": "标准普尔",
-     "pct": 0.35
+     "name": "军工电子Ⅱ",
+     "pct": -1.37
     }
    ]
   },
   {
-   "code": "000536",
-   "name": "华映科技",
-   "price": 4.37,
-   "pct": 10.08,
-   "amt_yi": 6.6,
-   "turnover": 5.46948,
-   "g60": 21.39,
+   "code": "603893",
+   "name": "瑞芯微",
+   "price": 231.8,
+   "pct": 3.11,
+   "amt_yi": 17.7,
+   "turnover": 1.82284,
+   "g60": 22.65,
    "pe": null,
    "main_net": 0,
-   "score": 59,
+   "score": 62,
    "parts": [
     40,
     0,
     15,
-    4
+    7
    ],
    "concepts": [
     {
-     "name": "昨日连板",
-     "pct": 4.08
+     "name": "福建自贸区",
+     "pct": 0.82
     },
     {
-     "name": "昨日涨停",
-     "pct": 1.45
-    }
-   ]
-  },
-  {
-   "code": "002268",
-   "name": "电科网安",
-   "price": 18.47,
-   "pct": 9.23,
-   "amt_yi": 5.9,
-   "turnover": 3.83729,
-   "g60": 29.89,
-   "pe": null,
-   "main_net": 0,
-   "score": 59,
-   "parts": [
-    40,
-    0,
-    15,
-    4
-   ],
-   "concepts": [
-    {
-     "name": "IPv6",
-     "pct": 0.97
-    },
-    {
-     "name": "标准普尔",
-     "pct": 0.34
-    }
-   ]
-  },
-  {
-   "code": "002261",
-   "name": "拓维信息",
-   "price": 32.03,
-   "pct": -1.02,
-   "amt_yi": 5.7,
-   "turnover": 1.56898,
-   "g60": 25.71,
-   "pe": null,
-   "main_net": 0,
-   "score": 59,
-   "parts": [
-    40,
-    0,
-    15,
-    4
-   ],
-   "concepts": [
-    {
-     "name": "昨日高换手",
-     "pct": -2.72
-    },
-    {
-     "name": "华为欧拉",
-     "pct": -1.81
-    }
-   ]
-  },
-  {
-   "code": "000555",
-   "name": "神州信息",
-   "price": 12.98,
-   "pct": 10.0,
-   "amt_yi": 5.7,
-   "turnover": 4.48341,
-   "g60": 16.94,
-   "pe": null,
-   "main_net": 0,
-   "score": 59,
-   "parts": [
-    40,
-    0,
-    15,
-    4
-   ],
-   "concepts": [
-    {
-     "name": "标准普尔",
-     "pct": 0.34
-    },
-    {
-     "name": "腾讯概念",
-     "pct": 0.21
-    }
-   ]
-  },
-  {
-   "code": "002298",
-   "name": "中电鑫龙",
-   "price": 9.56,
-   "pct": 10.01,
-   "amt_yi": 5.3,
-   "turnover": 8.33496,
-   "g60": 10.9,
-   "pe": null,
-   "main_net": 0,
-   "score": 59,
-   "parts": [
-    40,
-    0,
-    15,
-    4
-   ],
-   "concepts": [
-    {
-     "name": "昨日涨停",
-     "pct": 1.48
-    },
-    {
-     "name": "绿色电力",
-     "pct": -0.02
-    }
-   ]
-  },
-  {
-   "code": "002065",
-   "name": "东华软件",
-   "price": 7.76,
-   "pct": 5.58,
-   "amt_yi": 3.6,
-   "turnover": 1.60383,
-   "g60": 11.33,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "智能医疗",
-     "pct": 0.79
-    },
-    {
-     "name": "创新医疗服务",
-     "pct": 0.7
-    }
-   ]
-  },
-  {
-   "code": "000062",
-   "name": "深圳华强",
-   "price": 27.4,
-   "pct": 2.74,
-   "amt_yi": 3.5,
-   "turnover": 1.21777,
-   "g60": 15.27,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "内贸流通",
-     "pct": 0.54
-    },
-    {
-     "name": "电商概念",
-     "pct": 0.53
+     "name": "AI芯片",
+     "pct": 0.72
     }
    ]
   },
   {
    "code": "600519",
    "name": "贵州茅台",
-   "price": 1515.32,
-   "pct": 0.15,
-   "amt_yi": 3.2,
-   "turnover": 0.01662,
-   "g60": 13.93,
+   "price": 1513.5,
+   "pct": 0.03,
+   "amt_yi": 17.6,
+   "turnover": 0.09271,
+   "g60": 13.8,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 62,
    "parts": [
     40,
     0,
     15,
-    0
+    7
    ],
    "concepts": [
     {
      "name": "酿酒概念",
-     "pct": 1.36
+     "pct": 1.23
     },
     {
      "name": "消费风格",
+     "pct": 1.16
+    }
+   ]
+  },
+  {
+   "code": "002065",
+   "name": "东华软件",
+   "price": 7.84,
+   "pct": 6.67,
+   "amt_yi": 17.3,
+   "turnover": 7.48397,
+   "g60": 12.48,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "智能医疗",
+     "pct": 1.16
+    },
+    {
+     "name": "腾讯概念",
      "pct": 1.12
-    }
-   ]
-  },
-  {
-   "code": "688629",
-   "name": "华丰科技",
-   "price": 148.08,
-   "pct": 0.6,
-   "amt_yi": 3.0,
-   "turnover": 0.44443,
-   "g60": 20.98,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "机构重仓",
-     "pct": 0.02
-    },
-    {
-     "name": "央国企改革",
-     "pct": -0.12
-    }
-   ]
-  },
-  {
-   "code": "688262",
-   "name": "国芯科技",
-   "price": 33.0,
-   "pct": 2.96,
-   "amt_yi": 2.9,
-   "turnover": 2.56334,
-   "g60": 19.87,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "AIPC",
-     "pct": 0.21
-    },
-    {
-     "name": "AI芯片",
-     "pct": -0.05
-    }
-   ]
-  },
-  {
-   "code": "000521",
-   "name": "长虹美菱",
-   "price": 5.52,
-   "pct": 9.96,
-   "amt_yi": 2.9,
-   "turnover": 5.94691,
-   "g60": 12.42,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "冰洗",
-     "pct": 2.82
-    },
-    {
-     "name": "昨日首板",
-     "pct": 2.0
     }
    ]
   },
   {
    "code": "300339",
    "name": "润和软件",
-   "price": 42.2,
-   "pct": -0.47,
-   "amt_yi": 2.6,
-   "turnover": 0.81518,
-   "g60": 19.72,
+   "price": 42.91,
+   "pct": 1.2,
+   "amt_yi": 15.7,
+   "turnover": 4.78537,
+   "g60": 21.73,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 62,
    "parts": [
     40,
     0,
     15,
-    0
+    7
    ],
    "concepts": [
     {
-     "name": "华为欧拉",
-     "pct": -1.78
+     "name": "智能医疗",
+     "pct": 1.15
     },
     {
-     "name": "高市盈率",
-     "pct": -1.11
+     "name": "华为海思",
+     "pct": 1.01
     }
    ]
   },
   {
-   "code": "002579",
-   "name": "中京电子",
-   "price": 16.43,
-   "pct": -9.33,
-   "amt_yi": 2.3,
-   "turnover": 2.43815,
-   "g60": 16.52,
+   "code": "688820",
+   "name": "盛合晶微",
+   "price": 144.3,
+   "pct": -3.23,
+   "amt_yi": 14.0,
+   "turnover": 5.15187,
+   "g60": 16.21,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 62,
    "parts": [
     40,
     0,
     15,
-    0
+    7
    ],
    "concepts": [
     {
-     "name": "昨日高换手",
-     "pct": -2.68
+     "name": "高市盈率",
+     "pct": -0.6
     },
     {
-     "name": "印制电路板",
-     "pct": -2.24
+     "name": "半导体概念",
+     "pct": -0.39
+    }
+   ]
+  },
+  {
+   "code": "600887",
+   "name": "伊利股份",
+   "price": 34.29,
+   "pct": 2.7,
+   "amt_yi": 12.8,
+   "turnover": 0.59683,
+   "g60": 27.66,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "消费风格",
+     "pct": 1.18
+    },
+    {
+     "name": "味蕾经济",
+     "pct": 1.04
+    }
+   ]
+  },
+  {
+   "code": "688981",
+   "name": "中芯国际",
+   "price": 129.93,
+   "pct": 0.53,
+   "amt_yi": 12.1,
+   "turnover": 0.46938,
+   "g60": 7.26,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "集成电路制造",
+     "pct": 0.73
+    },
+    {
+     "name": "基金重仓",
+     "pct": 0.43
+    }
+   ]
+  },
+  {
+   "code": "002298",
+   "name": "中电鑫龙",
+   "price": 9.02,
+   "pct": 3.8,
+   "amt_yi": 11.9,
+   "turnover": 19.25444,
+   "g60": 4.64,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "昨日涨停",
+     "pct": 1.19
+    },
+    {
+     "name": "UWB概念",
+     "pct": 1.03
+    }
+   ]
+  },
+  {
+   "code": "688027",
+   "name": "国盾量子",
+   "price": 391.0,
+   "pct": -10.22,
+   "amt_yi": 11.8,
+   "turnover": 3.71543,
+   "g60": 5.53,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "量子科技",
+     "pct": -1.46
+    },
+    {
+     "name": "最近多板",
+     "pct": -1.07
     }
    ]
   }
