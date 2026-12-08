@@ -4,420 +4,420 @@
   {
    "code": "002261",
    "name": "拓维信息",
-   "price": 32.07,
-   "pct": -2.82,
-   "amt_yi": 4.5,
-   "turnover": 1.23734,
-   "g60": 23.92,
+   "price": 31.96,
+   "pct": -3.15,
+   "amt_yi": 29.4,
+   "turnover": 8.14978,
+   "g60": 23.49,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 66,
    "parts": [
     40,
     0,
     15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "华为欧拉",
-     "pct": -1.93
-    },
-    {
-     "name": "昨日高换手",
-     "pct": -1.91
-    }
-   ]
-  },
-  {
-   "code": "000034",
-   "name": "神州数码",
-   "price": 27.28,
-   "pct": -6.89,
-   "amt_yi": 3.0,
-   "turnover": 1.27569,
-   "g60": 15.35,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
+    11
    ],
    "concepts": [
     {
      "name": "昨日高换手",
-     "pct": -1.91
-    },
-    {
-     "name": "华为昇腾",
-     "pct": -1.72
-    }
-   ]
-  },
-  {
-   "code": "000555",
-   "name": "神州信息",
-   "price": 12.99,
-   "pct": 0.08,
-   "amt_yi": 2.9,
-   "turnover": 2.23127,
-   "g60": 19.17,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "增发预案指数",
-     "pct": 0.75
-    },
-    {
-     "name": "定增预案",
-     "pct": 0.73
-    }
-   ]
-  },
-  {
-   "code": "000062",
-   "name": "深圳华强",
-   "price": 27.3,
-   "pct": -6.95,
-   "amt_yi": 2.4,
-   "turnover": 0.84279,
-   "g60": 13.51,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "华为昇腾",
-     "pct": -1.63
+     "pct": -1.01
     },
     {
      "name": "最近多板",
-     "pct": -1.52
+     "pct": -0.56
     }
    ]
   },
   {
    "code": "600839",
    "name": "四川长虹",
-   "price": 8.84,
-   "pct": -4.54,
-   "amt_yi": 2.4,
-   "turnover": 0.5787,
-   "g60": 27.38,
+   "price": 8.85,
+   "pct": -4.43,
+   "amt_yi": 26.7,
+   "turnover": 6.6612,
+   "g60": 27.52,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 66,
    "parts": [
     40,
     0,
     15,
-    0
+    11
    ],
    "concepts": [
-    {
-     "name": "跨境支付",
-     "pct": -1.95
-    },
     {
      "name": "昨日高换手",
-     "pct": -1.89
+     "pct": -1.01
+    },
+    {
+     "name": "近期新高",
+     "pct": -0.75
     }
    ]
   },
   {
-   "code": "002065",
-   "name": "东华软件",
-   "price": 7.19,
-   "pct": -10.01,
-   "amt_yi": 2.3,
-   "turnover": 1.07031,
-   "g60": 3.9,
+   "code": "000034",
+   "name": "神州数码",
+   "price": 26.75,
+   "pct": -8.7,
+   "amt_yi": 25.1,
+   "turnover": 11.0544,
+   "g60": 13.11,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 66,
    "parts": [
     40,
     0,
     15,
-    0
+    11
    ],
    "concepts": [
     {
-     "name": "跨境支付",
-     "pct": -1.93
+     "name": "昨日高换手",
+     "pct": -1.04
     },
     {
-     "name": "网络安全",
-     "pct": -1.64
+     "name": "近期新高",
+     "pct": -0.75
     }
    ]
   },
   {
-   "code": "000536",
-   "name": "华映科技",
-   "price": 4.05,
-   "pct": -7.32,
-   "amt_yi": 2.2,
-   "turnover": 1.95858,
-   "g60": 11.26,
+   "code": "000062",
+   "name": "深圳华强",
+   "price": 27.69,
+   "pct": -5.62,
+   "amt_yi": 18.6,
+   "turnover": 6.57389,
+   "g60": 15.14,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 62,
    "parts": [
     40,
     0,
     15,
-    0
+    7
    ],
    "concepts": [
-    {
-     "name": "昨日打二板以上表现",
-     "pct": -5.33
-    },
     {
      "name": "最近多板",
-     "pct": -1.51
-    }
-   ]
-  },
-  {
-   "code": "600519",
-   "name": "贵州茅台",
-   "price": 1533.9,
-   "pct": 0.07,
-   "amt_yi": 2.1,
-   "turnover": 0.01089,
-   "g60": 16.56,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "食品饮料",
-     "pct": 1.6
+     "pct": -0.56
     },
     {
-     "name": "乡村振兴",
-     "pct": 1.23
-    }
-   ]
-  },
-  {
-   "code": "000521",
-   "name": "长虹美菱",
-   "price": 5.66,
-   "pct": 2.54,
-   "amt_yi": 2.1,
-   "turnover": 4.05883,
-   "g60": 14.81,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "冰洗",
-     "pct": 3.02
-    },
-    {
-     "name": "白色家电",
-     "pct": 2.12
-    }
-   ]
-  },
-  {
-   "code": "000858",
-   "name": "五 粮 液",
-   "price": 76.89,
-   "pct": 0.07,
-   "amt_yi": 2.0,
-   "turnover": 0.06823,
-   "g60": 7.6,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "新零售",
-     "pct": 1.77
-    },
-    {
-     "name": "食品饮料",
-     "pct": 1.6
-    }
-   ]
-  },
-  {
-   "code": "688820",
-   "name": "盛合晶微",
-   "price": 145.54,
-   "pct": 4.07,
-   "amt_yi": 2.0,
-   "turnover": 0.75674,
-   "g60": 13.0,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "基金增仓",
-     "pct": 0.9
-    },
-    {
-     "name": "高市盈率",
-     "pct": 0.59
-    }
-   ]
-  },
-  {
-   "code": "002226",
-   "name": "江南化工",
-   "price": 6.2,
-   "pct": -7.6,
-   "amt_yi": 1.9,
-   "turnover": 1.12219,
-   "g60": 21.33,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "民爆制品",
-     "pct": -0.81
-    },
-    {
-     "name": "ChatGPT概念",
-     "pct": -0.14
-    }
-   ]
-  },
-  {
-   "code": "300339",
-   "name": "润和软件",
-   "price": 39.17,
-   "pct": -2.05,
-   "amt_yi": 1.8,
-   "turnover": 0.58654,
-   "g60": 10.87,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "跨境支付",
-     "pct": -1.89
-    },
-    {
-     "name": "网络安全",
-     "pct": -1.6
+     "name": "互联网金融",
+     "pct": 0.45
     }
    ]
   },
   {
    "code": "688629",
    "name": "华丰科技",
-   "price": 135.34,
-   "pct": -3.05,
-   "amt_yi": 1.8,
-   "turnover": 0.28507,
-   "g60": 6.18,
+   "price": 141.18,
+   "pct": 1.13,
+   "amt_yi": 16.9,
+   "turnover": 2.68704,
+   "g60": 10.76,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 62,
    "parts": [
     40,
     0,
     15,
-    0
+    7
    ],
    "concepts": [
     {
-     "name": "华为昇腾",
-     "pct": -1.52
+     "name": "国防军工",
+     "pct": 3.39
     },
     {
-     "name": "中盘成长",
-     "pct": -0.29
+     "name": "军工电子Ⅱ",
+     "pct": 3.23
     }
    ]
   },
   {
-   "code": "000525",
-   "name": "红太阳",
-   "price": 5.4,
-   "pct": 4.85,
-   "amt_yi": 1.8,
-   "turnover": 2.88137,
-   "g60": 13.21,
+   "code": "600519",
+   "name": "贵州茅台",
+   "price": 1522.01,
+   "pct": -0.71,
+   "amt_yi": 14.2,
+   "turnover": 0.07461,
+   "g60": 15.65,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 62,
    "parts": [
     40,
     0,
     15,
-    0
+    7
    ],
    "concepts": [
     {
-     "name": "草甘膦",
-     "pct": 1.87
+     "name": "白酒Ⅱ",
+     "pct": -1.87
     },
     {
-     "name": "农药兽药",
-     "pct": 1.83
+     "name": "白酒Ⅲ",
+     "pct": -1.87
+    }
+   ]
+  },
+  {
+   "code": "688820",
+   "name": "盛合晶微",
+   "price": 147.6,
+   "pct": 5.54,
+   "amt_yi": 13.7,
+   "turnover": 5.13115,
+   "g60": 14.6,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "先进封装",
+     "pct": 2.39
+    },
+    {
+     "name": "半导体",
+     "pct": 2.28
+    }
+   ]
+  },
+  {
+   "code": "300339",
+   "name": "润和软件",
+   "price": 41.07,
+   "pct": 2.7,
+   "amt_yi": 13.1,
+   "turnover": 4.27834,
+   "g60": 16.25,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "华为海思",
+     "pct": 1.74
+    },
+    {
+     "name": "高市盈率",
+     "pct": 1.63
+    }
+   ]
+  },
+  {
+   "code": "603259",
+   "name": "药明康德",
+   "price": 154.39,
+   "pct": 1.2,
+   "amt_yi": 11.4,
+   "turnover": 0.2984,
+   "g60": 0.74,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "医疗研发外包",
+     "pct": 2.9
+    },
+    {
+     "name": "CRO",
+     "pct": 2.35
+    }
+   ]
+  },
+  {
+   "code": "000555",
+   "name": "神州信息",
+   "price": 12.94,
+   "pct": -0.31,
+   "amt_yi": 10.6,
+   "turnover": 8.66157,
+   "g60": 18.72,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "数字货币",
+     "pct": -0.93
+    },
+    {
+     "name": "近期新高",
+     "pct": -0.76
+    }
+   ]
+  },
+  {
+   "code": "688981",
+   "name": "中芯国际",
+   "price": 127.86,
+   "pct": 0.46,
+   "amt_yi": 10.5,
+   "turnover": 0.41942,
+   "g60": 3.01,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "半导体",
+     "pct": 2.29
+    },
+    {
+     "name": "半导体概念",
+     "pct": 2.06
+    }
+   ]
+  },
+  {
+   "code": "000536",
+   "name": "华映科技",
+   "price": 4.08,
+   "pct": -6.64,
+   "amt_yi": 10.2,
+   "turnover": 9.15385,
+   "g60": 12.09,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "近期新高",
+     "pct": -0.76
+    },
+    {
+     "name": "百日新高",
+     "pct": -0.66
+    }
+   ]
+  },
+  {
+   "code": "603893",
+   "name": "瑞芯微",
+   "price": 221.06,
+   "pct": 0.05,
+   "amt_yi": 9.4,
+   "turnover": 1.00487,
+   "g60": 14.73,
+   "pe": null,
+   "main_net": 0,
+   "score": 59,
+   "parts": [
+    40,
+    0,
+    15,
+    4
+   ],
+   "concepts": [
+    {
+     "name": "半导体",
+     "pct": 2.28
+    },
+    {
+     "name": "半导体概念",
+     "pct": 2.06
+    }
+   ]
+  },
+  {
+   "code": "000858",
+   "name": "五 粮 液",
+   "price": 76.26,
+   "pct": -0.75,
+   "amt_yi": 8.8,
+   "turnover": 0.29795,
+   "g60": 6.72,
+   "pe": null,
+   "main_net": 0,
+   "score": 59,
+   "parts": [
+    40,
+    0,
+    15,
+    4
+   ],
+   "concepts": [
+    {
+     "name": "白酒Ⅱ",
+     "pct": -1.89
+    },
+    {
+     "name": "白酒Ⅲ",
+     "pct": -1.89
+    }
+   ]
+  },
+  {
+   "code": "600809",
+   "name": "山西汾酒",
+   "price": 152.94,
+   "pct": -4.31,
+   "amt_yi": 8.3,
+   "turnover": 0.44023,
+   "g60": 24.29,
+   "pe": null,
+   "main_net": 0,
+   "score": 59,
+   "parts": [
+    40,
+    0,
+    15,
+    4
+   ],
+   "concepts": [
+    {
+     "name": "白酒Ⅲ",
+     "pct": -1.89
+    },
+    {
+     "name": "白酒Ⅱ",
+     "pct": -1.89
     }
    ]
   }
