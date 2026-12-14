@@ -1,1 +1,433 @@
-{"date": "2026-12-11", "items": [{"code": "600519", "name": "贵州茅台", "price": 1542.0, "pct": 1.08, "amt_yi": 76.3, "turnover": 0.39745, "g60": 19.99, "pe": null, "main_net": 0, "score": 70, "parts": [40, 0, 15, 15], "concepts": [{"name": "电商概念", "pct": 1.41}, {"name": "乡村振兴", "pct": 1.22}]}, {"code": "002261", "name": "拓维信息", "price": 28.81, "pct": -10.0, "amt_yi": 72.7, "turnover": 21.31746, "g60": 14.23, "pe": null, "main_net": 0, "score": 70, "parts": [40, 0, 15, 15], "concepts": [{"name": "华为欧拉", "pct": -3.79}, {"name": "华为昇腾", "pct": -2.55}]}, {"code": "688729", "name": "屹唐股份", "price": 28.84, "pct": 1.94, "amt_yi": 65.3, "turnover": 13.07085, "g60": 29.15, "pe": null, "main_net": 0, "score": 70, "parts": [40, 0, 15, 15], "concepts": [{"name": "央国企改革", "pct": 0.38}, {"name": "机构重仓", "pct": 0.38}]}, {"code": "688361", "name": "中科飞测", "price": 318.12, "pct": -3.16, "amt_yi": 59.1, "turnover": 5.18282, "g60": 3.02, "pe": null, "main_net": 0, "score": 70, "parts": [40, 0, 15, 15], "concepts": [{"name": "高带宽内存", "pct": -3.93}, {"name": "半导体设备", "pct": -3.7}]}, {"code": "688072", "name": "拓荆科技", "price": 657.0, "pct": 0.29, "amt_yi": 57.5, "turnover": 3.14119, "g60": 4.13, "pe": null, "main_net": 0, "score": 70, "parts": [40, 0, 15, 15], "concepts": [{"name": "机构重仓", "pct": 0.38}, {"name": "基金增仓", "pct": 0.22}]}, {"code": "688820", "name": "盛合晶微", "price": 152.1, "pct": -9.21, "amt_yi": 54.3, "turnover": 18.53971, "g60": 20.35, "pe": null, "main_net": 0, "score": 70, "parts": [40, 0, 15, 15], "concepts": [{"name": "集成电路制造", "pct": -4.87}, {"name": "先进封装", "pct": -2.59}]}, {"code": "600839", "name": "四川长虹", "price": 7.88, "pct": -9.94, "amt_yi": 52.5, "turnover": 14.22285, "g60": 15.88, "pe": null, "main_net": 0, "score": 70, "parts": [40, 0, 15, 15], "concepts": [{"name": "彩电", "pct": -3.0}, {"name": "昨日高换手", "pct": -2.16}]}, {"code": "000066", "name": "中国长城", "price": 14.2, "pct": -1.05, "amt_yi": 50.0, "turnover": 10.69218, "g60": 0.64, "pe": null, "main_net": 0, "score": 66, "parts": [40, 0, 15, 11], "concepts": [{"name": "华为鲲鹏", "pct": -1.77}, {"name": "信创", "pct": -1.56}]}, {"code": "300666", "name": "江丰电子", "price": 243.0, "pct": 2.66, "amt_yi": 41.0, "turnover": 7.78993, "g60": 3.98, "pe": null, "main_net": 0, "score": 66, "parts": [40, 0, 15, 11], "concepts": [{"name": "中韩自贸区", "pct": 1.72}, {"name": "回购计划", "pct": -0.14}]}, {"code": "000858", "name": "五 粮 液", "price": 77.61, "pct": -2.06, "amt_yi": 35.4, "turnover": 1.17084, "g60": 10.12, "pe": null, "main_net": 0, "score": 66, "parts": [40, 0, 15, 11], "concepts": [{"name": "白酒Ⅱ", "pct": -1.68}, {"name": "白酒Ⅲ", "pct": -1.68}]}, {"code": "000034", "name": "神州数码", "price": 23.8, "pct": -7.64, "amt_yi": 33.6, "turnover": 16.60655, "g60": 4.25, "pe": null, "main_net": 0, "score": 66, "parts": [40, 0, 15, 11], "concepts": [{"name": "华为海思", "pct": -2.85}, {"name": "华为昇腾", "pct": -2.55}]}, {"code": "600930", "name": "华电新能", "price": 4.24, "pct": 2.17, "amt_yi": 30.7, "turnover": 6.76259, "g60": 7.34, "pe": null, "main_net": 0, "score": 66, "parts": [40, 0, 15, 11], "concepts": [{"name": "风力发电", "pct": 1.62}, {"name": "电力", "pct": 1.61}]}, {"code": "688172", "name": "燕东微", "price": 46.8, "pct": -4.22, "amt_yi": 25.3, "turnover": 4.49465, "g60": 6.12, "pe": null, "main_net": 0, "score": 66, "parts": [40, 0, 15, 11], "concepts": [{"name": "分立器件", "pct": -2.46}, {"name": "半导体", "pct": -2.41}]}, {"code": "601579", "name": "会稽山", "price": 27.7, "pct": -5.46, "amt_yi": 24.1, "turnover": 17.77121, "g60": 14.27, "pe": null, "main_net": 0, "score": 66, "parts": [40, 0, 15, 11], "concepts": [{"name": "昨日高换手", "pct": -2.16}, {"name": "昨日打二板以上表现", "pct": -0.95}]}, {"code": "300760", "name": "迈瑞医疗", "price": 187.09, "pct": 1.14, "amt_yi": 23.5, "turnover": 1.04544, "g60": 12.91, "pe": null, "main_net": 0, "score": 66, "parts": [40, 0, 15, 11], "concepts": [{"name": "医疗器械", "pct": 0.61}, {"name": "医疗设备", "pct": 0.52}]}], "meta": {"name": "综合评分策略", "pool": 150, "scored": 60, "rule": "成交额前150 → 60日涨幅为正预筛 → 逐只K线算 趋势40+资金30+动量15+活跃15", "source": "本地库 quant.db（新浪管线）", "fund_flow": "缺失(资金项降级为0)"}}
+{
+ "date": "2026-12-14",
+ "items": [
+  {
+   "code": "300766",
+   "name": "每日互动",
+   "price": 26.94,
+   "pct": 11.14,
+   "amt_yi": 6.9,
+   "turnover": 7.11463,
+   "g60": 22.12,
+   "pe": null,
+   "main_net": 0,
+   "score": 59,
+   "parts": [
+    40,
+    0,
+    15,
+    4
+   ],
+   "concepts": [
+    {
+     "name": "昨日首板",
+     "pct": 4.9
+    },
+    {
+     "name": "昨日涨停",
+     "pct": 3.91
+    }
+   ]
+  },
+  {
+   "code": "002261",
+   "name": "拓维信息",
+   "price": 28.37,
+   "pct": -1.53,
+   "amt_yi": 6.4,
+   "turnover": 1.9557,
+   "g60": 12.13,
+   "pe": null,
+   "main_net": 0,
+   "score": 59,
+   "parts": [
+    40,
+    0,
+    15,
+    4
+   ],
+   "concepts": [
+    {
+     "name": "昨日龙虎榜",
+     "pct": 0.91
+    },
+    {
+     "name": "疑似减持受限",
+     "pct": 1.13
+    }
+   ]
+  },
+  {
+   "code": "603667",
+   "name": "五洲新春",
+   "price": 61.04,
+   "pct": 10.0,
+   "amt_yi": 4.9,
+   "turnover": 2.10826,
+   "g60": 29.49,
+   "pe": null,
+   "main_net": 0,
+   "score": 55,
+   "parts": [
+    40,
+    0,
+    15,
+    0
+   ],
+   "concepts": [
+    {
+     "name": "机器人执行器",
+     "pct": 2.61
+    },
+    {
+     "name": "人形机器人",
+     "pct": 2.12
+    }
+   ]
+  },
+  {
+   "code": "688820",
+   "name": "盛合晶微",
+   "price": 150.8,
+   "pct": -0.85,
+   "amt_yi": 2.9,
+   "turnover": 0.99301,
+   "g60": 14.54,
+   "pe": null,
+   "main_net": 0,
+   "score": 55,
+   "parts": [
+    40,
+    0,
+    15,
+    0
+   ],
+   "concepts": [
+    {
+     "name": "集成电路制造",
+     "pct": 0.82
+    },
+    {
+     "name": "大盘成长",
+     "pct": 0.9
+    }
+   ]
+  },
+  {
+   "code": "002017",
+   "name": "东信和平",
+   "price": 16.94,
+   "pct": -2.53,
+   "amt_yi": 2.5,
+   "turnover": 2.53307,
+   "g60": 14.0,
+   "pe": null,
+   "main_net": 0,
+   "score": 55,
+   "parts": [
+    40,
+    0,
+    15,
+    0
+   ],
+   "concepts": [
+    {
+     "name": "昨日龙虎榜",
+     "pct": 0.94
+    },
+    {
+     "name": "央国企改革",
+     "pct": 1.04
+    }
+   ]
+  },
+  {
+   "code": "000066",
+   "name": "中国长城",
+   "price": 14.33,
+   "pct": 0.92,
+   "amt_yi": 2.4,
+   "turnover": 0.52181,
+   "g60": 3.17,
+   "pe": null,
+   "main_net": 0,
+   "score": 55,
+   "parts": [
+    40,
+    0,
+    15,
+    0
+   ],
+   "concepts": [
+    {
+     "name": "智算中心（AIDC）",
+     "pct": 2.4
+    },
+    {
+     "name": "液冷服务器",
+     "pct": 2.11
+    }
+   ]
+  },
+  {
+   "code": "300666",
+   "name": "江丰电子",
+   "price": 239.14,
+   "pct": -1.59,
+   "amt_yi": 2.3,
+   "turnover": 0.43492,
+   "g60": 3.77,
+   "pe": null,
+   "main_net": 0,
+   "score": 55,
+   "parts": [
+    40,
+    0,
+    15,
+    0
+   ],
+   "concepts": [
+    {
+     "name": "即将解禁",
+     "pct": 0.92
+    },
+    {
+     "name": "半导体材料",
+     "pct": 0.95
+    }
+   ]
+  },
+  {
+   "code": "300115",
+   "name": "长盈精密",
+   "price": 27.84,
+   "pct": 4.86,
+   "amt_yi": 2.1,
+   "turnover": 0.545,
+   "g60": 21.04,
+   "pe": null,
+   "main_net": 0,
+   "score": 55,
+   "parts": [
+    40,
+    0,
+    15,
+    0
+   ],
+   "concepts": [
+    {
+     "name": "机器人执行器",
+     "pct": 2.83
+    },
+    {
+     "name": "铜缆高速连接",
+     "pct": 2.54
+    }
+   ]
+  },
+  {
+   "code": "002123",
+   "name": "梦网科技",
+   "price": 8.47,
+   "pct": 10.0,
+   "amt_yi": 2.0,
+   "turnover": 3.24494,
+   "g60": 9.15,
+   "pe": null,
+   "main_net": 0,
+   "score": 55,
+   "parts": [
+    40,
+    0,
+    15,
+    0
+   ],
+   "concepts": [
+    {
+     "name": "智谱AI概念",
+     "pct": 4.03
+    },
+    {
+     "name": "ChatGPT概念",
+     "pct": 2.84
+    }
+   ]
+  },
+  {
+   "code": "688072",
+   "name": "拓荆科技",
+   "price": 648.58,
+   "pct": -1.28,
+   "amt_yi": 2.0,
+   "turnover": 0.10685,
+   "g60": 4.46,
+   "pe": null,
+   "main_net": 0,
+   "score": 55,
+   "parts": [
+    40,
+    0,
+    15,
+    0
+   ],
+   "concepts": [
+    {
+     "name": "半导体设备",
+     "pct": 0.19
+    },
+    {
+     "name": "即将解禁",
+     "pct": 0.92
+    }
+   ]
+  },
+  {
+   "code": "600571",
+   "name": "信雅达",
+   "price": 13.13,
+   "pct": 9.97,
+   "amt_yi": 2.0,
+   "turnover": 3.25323,
+   "g60": 24.22,
+   "pe": null,
+   "main_net": 0,
+   "score": 55,
+   "parts": [
+    40,
+    0,
+    15,
+    0
+   ],
+   "concepts": [
+    {
+     "name": "昨日首板",
+     "pct": 4.92
+    },
+    {
+     "name": "昨日涨停",
+     "pct": 3.97
+    }
+   ]
+  },
+  {
+   "code": "600519",
+   "name": "贵州茅台",
+   "price": 1534.83,
+   "pct": -0.46,
+   "amt_yi": 1.9,
+   "turnover": 0.01014,
+   "g60": 20.36,
+   "pe": null,
+   "main_net": 0,
+   "score": 55,
+   "parts": [
+    40,
+    0,
+    15,
+    0
+   ],
+   "concepts": [
+    {
+     "name": "昨日成交前十",
+     "pct": 0.8
+    },
+    {
+     "name": "茅指数",
+     "pct": 0.9
+    }
+   ]
+  },
+  {
+   "code": "000525",
+   "name": "红太阳",
+   "price": 6.04,
+   "pct": -1.79,
+   "amt_yi": 1.9,
+   "turnover": 2.88287,
+   "g60": 28.24,
+   "pe": null,
+   "main_net": 0,
+   "score": 55,
+   "parts": [
+    40,
+    0,
+    15,
+    0
+   ],
+   "concepts": [
+    {
+     "name": "昨日资金前十",
+     "pct": -0.01
+    },
+    {
+     "name": "草甘膦",
+     "pct": 0.48
+    }
+   ]
+  },
+  {
+   "code": "002843",
+   "name": "泰嘉股份",
+   "price": 16.41,
+   "pct": 9.99,
+   "amt_yi": 1.7,
+   "turnover": 4.03682,
+   "g60": 5.39,
+   "pe": null,
+   "main_net": 0,
+   "score": 55,
+   "parts": [
+    40,
+    0,
+    15,
+    0
+   ],
+   "concepts": [
+    {
+     "name": "金属制品",
+     "pct": 1.88
+    },
+    {
+     "name": "AIPC",
+     "pct": 1.88
+    }
+   ]
+  },
+  {
+   "code": "300146",
+   "name": "汤臣倍健",
+   "price": 11.79,
+   "pct": 1.64,
+   "amt_yi": 1.6,
+   "turnover": 1.24243,
+   "g60": 26.91,
+   "pe": null,
+   "main_net": 0,
+   "score": 55,
+   "parts": [
+    40,
+    0,
+    15,
+    0
+   ],
+   "concepts": [
+    {
+     "name": "DeepSeek概念",
+     "pct": 2.3
+    },
+    {
+     "name": "AI应用",
+     "pct": 2.23
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "name": "综合评分策略",
+  "pool": 150,
+  "scored": 60,
+  "rule": "成交额前150 → 60日涨幅为正预筛 → 逐只K线算 趋势40+资金30+动量15+活跃15",
+  "source": "本地库 quant.db（新浪管线）",
+  "fund_flow": "缺失(资金项降级为0)"
+ }
+}
