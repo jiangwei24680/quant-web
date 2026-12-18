@@ -2,86 +2,170 @@
  "date": "2026-12-18",
  "items": [
   {
-   "code": "300638",
-   "name": "广和通",
-   "price": 21.35,
-   "pct": 0.47,
-   "amt_yi": 3.7,
-   "turnover": 3.27527,
-   "g60": 13.44,
+   "code": "603667",
+   "name": "五洲新春",
+   "price": 65.18,
+   "pct": 1.35,
+   "amt_yi": 16.2,
+   "turnover": 6.43101,
+   "g60": 29.04,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 62,
    "parts": [
     40,
     0,
     15,
-    0
+    7
    ],
    "concepts": [
     {
-     "name": "昨日涨停",
-     "pct": 3.44
+     "name": "通用设备",
+     "pct": 1.61
     },
     {
-     "name": "昨日首板",
-     "pct": 3.31
+     "name": "金属制品",
+     "pct": 1.61
     }
    ]
   },
   {
    "code": "002432",
    "name": "九安医疗",
-   "price": 60.73,
-   "pct": 0.38,
-   "amt_yi": 3.4,
-   "turnover": 1.20543,
-   "g60": 0.53,
+   "price": 61.0,
+   "pct": 0.83,
+   "amt_yi": 13.9,
+   "turnover": 4.88241,
+   "g60": 0.98,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 62,
    "parts": [
     40,
     0,
     15,
-    0
+    7
    ],
    "concepts": [
     {
      "name": "昨日炸板",
-     "pct": 2.0
+     "pct": 1.78
     },
     {
      "name": "昨日触板",
-     "pct": 1.79
+     "pct": 1.46
     }
    ]
   },
   {
-   "code": "300608",
-   "name": "思特奇",
-   "price": 12.46,
-   "pct": -3.41,
-   "amt_yi": 2.9,
-   "turnover": 7.25998,
-   "g60": 29.52,
+   "code": "600877",
+   "name": "电科芯片",
+   "price": 14.33,
+   "pct": 4.6,
+   "amt_yi": 12.3,
+   "turnover": 7.31514,
+   "g60": 20.72,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 62,
    "parts": [
     40,
     0,
     15,
-    0
+    7
+   ],
+   "concepts": [
+    {
+     "name": "昨日打二板以上表现",
+     "pct": 8.23
+    },
+    {
+     "name": "昨日涨停",
+     "pct": 3.4
+    }
+   ]
+  },
+  {
+   "code": "300638",
+   "name": "广和通",
+   "price": 20.31,
+   "pct": -4.42,
+   "amt_yi": 10.6,
+   "turnover": 9.56172,
+   "g60": 7.92,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "通信终端及配件",
+     "pct": 0.14
+    },
+    {
+     "name": "物理AI",
+     "pct": 0.16
+    }
+   ]
+  },
+  {
+   "code": "603893",
+   "name": "瑞芯微",
+   "price": 240.67,
+   "pct": 0.7,
+   "amt_yi": 28.7,
+   "turnover": 2.78227,
+   "g60": 32.81,
+   "pe": null,
+   "main_net": 0,
+   "score": 61,
+   "parts": [
+    40,
+    0,
+    10,
+    11
+   ],
+   "concepts": [
+    {
+     "name": "智能音箱",
+     "pct": 2.08
+    },
+    {
+     "name": "昨日炸板",
+     "pct": 1.75
+    }
+   ]
+  },
+  {
+   "code": "600797",
+   "name": "浙大网新",
+   "price": 8.05,
+   "pct": -3.36,
+   "amt_yi": 9.3,
+   "turnover": 11.3796,
+   "g60": 23.28,
+   "pe": null,
+   "main_net": 0,
+   "score": 59,
+   "parts": [
+    40,
+    0,
+    15,
+    4
    ],
    "concepts": [
     {
      "name": "昨日龙虎榜",
-     "pct": 0.04
+     "pct": 0.26
     },
     {
-     "name": "互联网金融",
-     "pct": 0.4
+     "name": "ChatGPT概念",
+     "pct": 0.27
     }
    ]
   },
@@ -90,334 +174,250 @@
    "name": "首开股份",
    "price": 3.84,
    "pct": 10.03,
-   "amt_yi": 2.7,
-   "turnover": 2.70312,
+   "amt_yi": 9.2,
+   "turnover": 9.35912,
    "g60": 23.87,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 59,
    "parts": [
     40,
     0,
     15,
-    0
+    4
    ],
    "concepts": [
     {
      "name": "昨日打二板以上表现",
-     "pct": 5.42
+     "pct": 8.15
     },
     {
      "name": "昨日涨停",
-     "pct": 3.43
+     "pct": 3.39
     }
    ]
   },
   {
-   "code": "600877",
-   "name": "电科芯片",
-   "price": 13.71,
-   "pct": 0.07,
-   "amt_yi": 2.2,
-   "turnover": 1.32329,
-   "g60": 15.5,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "昨日打二板以上表现",
-     "pct": 5.42
-    },
-    {
-     "name": "昨日涨停",
-     "pct": 3.43
-    }
-   ]
-  },
-  {
-   "code": "300115",
-   "name": "长盈精密",
-   "price": 28.43,
-   "pct": 2.75,
-   "amt_yi": 2.1,
-   "turnover": 0.54804,
-   "g60": 15.19,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "消费电子零部件及组装",
-     "pct": 1.9
-    },
-    {
-     "name": "消费电子",
-     "pct": 1.84
-    }
-   ]
-  },
-  {
-   "code": "000881",
-   "name": "中广核技",
-   "price": 6.88,
+   "code": "002031",
+   "name": "巨轮智能",
+   "price": 5.57,
    "pct": 10.08,
-   "amt_yi": 1.9,
-   "turnover": 3.04521,
-   "g60": 7.33,
+   "amt_yi": 8.8,
+   "turnover": 7.41159,
+   "g60": 8.79,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 59,
    "parts": [
     40,
     0,
     15,
-    0
+    4
+   ],
+   "concepts": [
+    {
+     "name": "工业母机",
+     "pct": 1.6
+    },
+    {
+     "name": "连续亏损",
+     "pct": 1.49
+    }
+   ]
+  },
+  {
+   "code": "600850",
+   "name": "电科数字",
+   "price": 16.01,
+   "pct": 3.83,
+   "amt_yi": 7.6,
+   "turnover": 5.79613,
+   "g60": 15.76,
+   "pe": null,
+   "main_net": 0,
+   "score": 59,
+   "parts": [
+    40,
+    0,
+    15,
+    4
    ],
    "concepts": [
     {
      "name": "昨日涨停",
-     "pct": 3.46
+     "pct": 3.38
     },
     {
      "name": "昨日首板",
-     "pct": 3.35
+     "pct": 3.29
     }
    ]
   },
   {
-   "code": "000710",
-   "name": "贝瑞基因",
-   "price": 9.41,
-   "pct": 10.06,
-   "amt_yi": 1.9,
-   "turnover": 5.93937,
-   "g60": 10.19,
+   "code": "688017",
+   "name": "绿的谐波",
+   "price": 300.0,
+   "pct": 0.27,
+   "amt_yi": 7.1,
+   "turnover": 1.27949,
+   "g60": 3.22,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 59,
    "parts": [
     40,
     0,
     15,
-    0
+    4
    ],
    "concepts": [
     {
-     "name": "诊断服务",
-     "pct": 2.89
+     "name": "工业母机",
+     "pct": 1.55
     },
     {
-     "name": "昨日炸板",
-     "pct": 1.96
+     "name": "半导体概念",
+     "pct": 1.43
     }
    ]
   },
   {
-   "code": "603667",
-   "name": "五洲新春",
-   "price": 64.6,
-   "pct": 0.45,
-   "amt_yi": 1.9,
-   "turnover": 0.74599,
-   "g60": 27.9,
+   "code": "002931",
+   "name": "锋龙股份",
+   "price": 53.12,
+   "pct": 4.38,
+   "amt_yi": 7.1,
+   "turnover": 6.56357,
+   "g60": 29.56,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 59,
    "parts": [
     40,
     0,
     15,
-    0
+    4
    ],
    "concepts": [
-    {
-     "name": "金属制品",
-     "pct": 1.31
-    },
     {
      "name": "通用设备",
-     "pct": 1.22
-    }
-   ]
-  },
-  {
-   "code": "000818",
-   "name": "航锦科技",
-   "price": 11.66,
-   "pct": -2.43,
-   "amt_yi": 1.5,
-   "turnover": 1.89427,
-   "g60": 0.78,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "氯碱",
-     "pct": 0.41
+     "pct": 1.55
     },
     {
-     "name": "标准普尔",
-     "pct": 0.48
-    }
-   ]
-  },
-  {
-   "code": "002009",
-   "name": "天奇股份",
-   "price": 17.49,
-   "pct": 0.17,
-   "amt_yi": 1.4,
-   "turnover": 2.32393,
-   "g60": 12.69,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "最近多板",
-     "pct": 1.92
-    },
-    {
-     "name": "QFII重仓",
-     "pct": 1.24
-    }
-   ]
-  },
-  {
-   "code": "600797",
-   "name": "浙大网新",
-   "price": 7.89,
-   "pct": -5.28,
-   "amt_yi": 1.2,
-   "turnover": 1.52479,
-   "g60": 20.83,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "昨日龙虎榜",
-     "pct": 0.05
-    },
-    {
-     "name": "东数西算",
-     "pct": 0.3
-    }
-   ]
-  },
-  {
-   "code": "002660",
-   "name": "茂硕电源",
-   "price": 8.02,
-   "pct": 10.01,
-   "amt_yi": 1.2,
-   "turnover": 4.32265,
-   "g60": 2.3,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "昨日涨停",
-     "pct": 3.44
-    },
-    {
-     "name": "昨日首板",
-     "pct": 3.33
-    }
-   ]
-  },
-  {
-   "code": "002583",
-   "name": "海能达",
-   "price": 10.25,
-   "pct": 9.98,
-   "amt_yi": 1.2,
-   "turnover": 0.89456,
-   "g60": 24.54,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "昨日涨停",
-     "pct": 3.44
-    },
-    {
-     "name": "昨日首板",
-     "pct": 3.32
+     "name": "金属制品",
+     "pct": 1.54
     }
    ]
   },
   {
    "code": "002050",
    "name": "三花智控",
-   "price": 36.0,
-   "pct": 1.35,
-   "amt_yi": 1.1,
-   "turnover": 0.08585,
-   "g60": 3.93,
+   "price": 35.36,
+   "pct": -0.45,
+   "amt_yi": 6.9,
+   "turnover": 0.52288,
+   "g60": 2.08,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 59,
    "parts": [
     40,
     0,
     15,
-    0
+    4
    ],
    "concepts": [
     {
-     "name": "家电零部件Ⅱ",
-     "pct": 1.38
+     "name": "行业龙头",
+     "pct": 0.35
     },
     {
-     "name": "家电零部件Ⅲ",
-     "pct": 1.38
+     "name": "标准普尔",
+     "pct": 0.49
+    }
+   ]
+  },
+  {
+   "code": "600171",
+   "name": "上海贝岭",
+   "price": 22.78,
+   "pct": -3.52,
+   "amt_yi": 6.9,
+   "turnover": 4.17181,
+   "g60": 1.06,
+   "pe": null,
+   "main_net": 0,
+   "score": 59,
+   "parts": [
+    40,
+    0,
+    15,
+    4
+   ],
+   "concepts": [
+    {
+     "name": "标准普尔",
+     "pct": 0.48
+    },
+    {
+     "name": "模拟芯片设计",
+     "pct": 0.61
+    }
+   ]
+  },
+  {
+   "code": "300115",
+   "name": "长盈精密",
+   "price": 27.72,
+   "pct": 0.18,
+   "amt_yi": 6.7,
+   "turnover": 1.74426,
+   "g60": 12.32,
+   "pe": null,
+   "main_net": 0,
+   "score": 59,
+   "parts": [
+    40,
+    0,
+    15,
+    4
+   ],
+   "concepts": [
+    {
+     "name": "柔性屏(折叠屏)",
+     "pct": 1.63
+    },
+    {
+     "name": "消费电子零部件及组装",
+     "pct": 1.58
+    }
+   ]
+  },
+  {
+   "code": "300608",
+   "name": "思特奇",
+   "price": 12.49,
+   "pct": -3.18,
+   "amt_yi": 6.5,
+   "turnover": 16.81945,
+   "g60": 29.83,
+   "pe": null,
+   "main_net": 0,
+   "score": 59,
+   "parts": [
+    40,
+    0,
+    15,
+    4
+   ],
+   "concepts": [
+    {
+     "name": "IPv6",
+     "pct": 0.23
+    },
+    {
+     "name": "昨日龙虎榜",
+     "pct": 0.25
     }
    ]
   }
