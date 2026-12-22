@@ -4,420 +4,420 @@
   {
    "code": "601360",
    "name": "三六零",
-   "price": 9.48,
-   "pct": 8.22,
-   "amt_yi": 2.7,
-   "turnover": 0.40181,
-   "g60": 4.98,
+   "price": 9.08,
+   "pct": 3.65,
+   "amt_yi": 23.5,
+   "turnover": 3.6224,
+   "g60": 0.55,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 66,
    "parts": [
     40,
     0,
     15,
-    0
+    11
    ],
    "concepts": [
     {
      "name": "昨日涨停",
-     "pct": 1.3
+     "pct": 0.84
     },
     {
      "name": "昨日首板",
-     "pct": 1.17
-    }
-   ]
-  },
-  {
-   "code": "300674",
-   "name": "宇信科技",
-   "price": 20.73,
-   "pct": 6.2,
-   "amt_yi": 1.0,
-   "turnover": 0.70021,
-   "g60": 24.58,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "昨日涨停",
-     "pct": 1.26
-    },
-    {
-     "name": "昨日首板",
-     "pct": 1.17
-    }
-   ]
-  },
-  {
-   "code": "002432",
-   "name": "九安医疗",
-   "price": 69.0,
-   "pct": -1.22,
-   "amt_yi": 0.9,
-   "turnover": 0.29051,
-   "g60": 8.18,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "Kimi概念",
-     "pct": -2.01
-    },
-    {
-     "name": "数据要素",
-     "pct": -1.7
-    }
-   ]
-  },
-  {
-   "code": "000796",
-   "name": "凯撒旅业",
-   "price": 4.08,
-   "pct": 9.68,
-   "amt_yi": 0.7,
-   "turnover": 1.30077,
-   "g60": 5.7,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "旅游综合",
-     "pct": 0.33
-    },
-    {
-     "name": "即将解禁",
-     "pct": -0.01
+     "pct": 0.53
     }
    ]
   },
   {
    "code": "300115",
    "name": "长盈精密",
-   "price": 30.0,
-   "pct": 8.11,
-   "amt_yi": 0.6,
-   "turnover": 0.14397,
-   "g60": 22.5,
+   "price": 30.05,
+   "pct": 8.29,
+   "amt_yi": 19.5,
+   "turnover": 4.71063,
+   "g60": 22.7,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 62,
    "parts": [
     40,
     0,
     15,
-    0
+    7
    ],
    "concepts": [
     {
      "name": "机器人执行器",
-     "pct": 3.16
+     "pct": 2.59
     },
     {
      "name": "减速器",
-     "pct": 2.44
+     "pct": 2.12
     }
    ]
   },
   {
-   "code": "300825",
-   "name": "阿尔特",
-   "price": 14.01,
-   "pct": -4.04,
-   "amt_yi": 0.6,
-   "turnover": 0.811,
-   "g60": 5.66,
+   "code": "002432",
+   "name": "九安医疗",
+   "price": 69.5,
+   "pct": -0.5,
+   "amt_yi": 16.8,
+   "turnover": 5.29937,
+   "g60": 8.97,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 62,
    "parts": [
     40,
     0,
     15,
-    0
+    7
    ],
    "concepts": [
     {
-     "name": "智谱AI概念",
-     "pct": -1.92
+     "name": "昨日龙虎榜",
+     "pct": -1.79
     },
     {
-     "name": "算力租赁",
-     "pct": -1.75
-    }
-   ]
-  },
-  {
-   "code": "002439",
-   "name": "启明星辰",
-   "price": 16.54,
-   "pct": 0.3,
-   "amt_yi": 0.5,
-   "turnover": 0.45152,
-   "g60": 17.06,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "昨日涨停",
-     "pct": 1.22
-    },
-    {
-     "name": "昨日首板",
-     "pct": 1.08
-    }
-   ]
-  },
-  {
-   "code": "002212",
-   "name": "天融信",
-   "price": 7.58,
-   "pct": 0.4,
-   "amt_yi": 0.5,
-   "turnover": 0.60467,
-   "g60": 4.12,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "昨日涨停",
-     "pct": 1.22
-    },
-    {
-     "name": "最近多板",
-     "pct": -0.25
-    }
-   ]
-  },
-  {
-   "code": "002017",
-   "name": "东信和平",
-   "price": 18.29,
-   "pct": -4.59,
-   "amt_yi": 0.5,
-   "turnover": 0.46243,
-   "g60": 21.85,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "昨日高换手",
-     "pct": -2.7
-    },
-    {
-     "name": "数字货币",
-     "pct": -2.43
+     "name": "数据要素",
+     "pct": -1.78
     }
    ]
   },
   {
    "code": "603893",
    "name": "瑞芯微",
-   "price": 242.77,
-   "pct": 0.49,
-   "amt_yi": 0.5,
-   "turnover": 0.04429,
-   "g60": 22.61,
+   "price": 238.56,
+   "pct": -1.25,
+   "amt_yi": 13.9,
+   "turnover": 1.3693,
+   "g60": 20.48,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 62,
    "parts": [
     40,
     0,
     15,
-    0
+    7
    ],
    "concepts": [
     {
-     "name": "人形机器人",
-     "pct": 1.08
+     "name": "边缘计算",
+     "pct": -1.48
     },
     {
-     "name": "机器人概念",
-     "pct": 0.26
+     "name": "百度概念",
+     "pct": -1.36
     }
    ]
   },
   {
    "code": "688131",
    "name": "皓元医药",
-   "price": 108.6,
+   "price": 112.48,
+   "pct": 3.57,
+   "amt_yi": 12.9,
+   "turnover": 5.41522,
+   "g60": 10.08,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "昨日涨停",
+     "pct": 0.9
+    },
+    {
+     "name": "医疗研发外包",
+     "pct": 0.69
+    }
+   ]
+  },
+  {
+   "code": "600171",
+   "name": "上海贝岭",
+   "price": 25.99,
+   "pct": 4.46,
+   "amt_yi": 12.9,
+   "turnover": 6.93364,
+   "g60": 12.27,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "IGBT概念",
+     "pct": 0.13
+    },
+    {
+     "name": "无线耳机",
+     "pct": -0.05
+    }
+   ]
+  },
+  {
+   "code": "300674",
+   "name": "宇信科技",
+   "price": 19.46,
+   "pct": -0.31,
+   "amt_yi": 12.4,
+   "turnover": 8.83872,
+   "g60": 16.95,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "华为昇腾",
+     "pct": -2.54
+    },
+    {
+     "name": "MLOps概念",
+     "pct": -2.44
+    }
+   ]
+  },
+  {
+   "code": "600797",
+   "name": "浙大网新",
+   "price": 8.71,
+   "pct": -7.83,
+   "amt_yi": 11.4,
+   "turnover": 12.41182,
+   "g60": 29.61,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "昨日高换手",
+     "pct": -2.88
+    },
+    {
+     "name": "华为昇腾",
+     "pct": -2.56
+    }
+   ]
+  },
+  {
+   "code": "603667",
+   "name": "五洲新春",
+   "price": 64.69,
+   "pct": 0.53,
+   "amt_yi": 11.1,
+   "turnover": 4.45284,
+   "g60": 26.92,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "机器人执行器",
+     "pct": 2.97
+    },
+    {
+     "name": "减速器",
+     "pct": 2.38
+    }
+   ]
+  },
+  {
+   "code": "002583",
+   "name": "海能达",
+   "price": 11.64,
+   "pct": 3.19,
+   "amt_yi": 31.7,
+   "turnover": 20.34283,
+   "g60": 40.41,
+   "pe": null,
+   "main_net": 0,
+   "score": 61,
+   "parts": [
+    40,
+    0,
+    10,
+    11
+   ],
+   "concepts": [
+    {
+     "name": "昨日打二板以上表现",
+     "pct": 5.24
+    },
+    {
+     "name": "机器人概念",
+     "pct": 0.5
+    }
+   ]
+  },
+  {
+   "code": "688017",
+   "name": "绿的谐波",
+   "price": 312.55,
+   "pct": 2.2,
+   "amt_yi": 9.8,
+   "turnover": 1.71215,
+   "g60": 8.19,
+   "pe": null,
+   "main_net": 0,
+   "score": 59,
+   "parts": [
+    40,
+    0,
+    15,
+    4
+   ],
+   "concepts": [
+    {
+     "name": "机器人执行器",
+     "pct": 2.98
+    },
+    {
+     "name": "减速器",
+     "pct": 2.4
+    }
+   ]
+  },
+  {
+   "code": "002017",
+   "name": "东信和平",
+   "price": 17.25,
+   "pct": -10.02,
+   "amt_yi": 9.7,
+   "turnover": 9.46037,
+   "g60": 14.92,
+   "pe": null,
+   "main_net": 0,
+   "score": 59,
+   "parts": [
+    40,
+    0,
+    15,
+    4
+   ],
+   "concepts": [
+    {
+     "name": "昨日高换手",
+     "pct": -2.88
+    },
+    {
+     "name": "数据安全",
+     "pct": -2.53
+    }
+   ]
+  },
+  {
+   "code": "300825",
+   "name": "阿尔特",
+   "price": 14.6,
    "pct": 0.0,
-   "amt_yi": 0.4,
-   "turnover": 0.19112,
-   "g60": 6.28,
+   "amt_yi": 8.6,
+   "turnover": 11.90367,
+   "g60": 10.11,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 59,
    "parts": [
     40,
     0,
     15,
-    0
+    4
    ],
    "concepts": [
     {
-     "name": "昨日涨停",
-     "pct": 1.19
+     "name": "减速器",
+     "pct": 2.43
     },
     {
-     "name": "昨日首板",
-     "pct": 1.03
+     "name": "汽车",
+     "pct": 0.91
     }
    ]
   },
   {
-   "code": "600376",
-   "name": "首开股份",
-   "price": 3.61,
-   "pct": 0.0,
-   "amt_yi": 0.4,
-   "turnover": 0.46393,
-   "g60": 9.06,
+   "code": "000559",
+   "name": "万向钱潮",
+   "price": 12.49,
+   "pct": 2.21,
+   "amt_yi": 8.4,
+   "turnover": 1.99193,
+   "g60": 6.57,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 59,
    "parts": [
     40,
     0,
     15,
-    0
+    4
    ],
    "concepts": [
     {
-     "name": "最近多板",
-     "pct": -0.28
+     "name": "汽车零部件",
+     "pct": 1.17
     },
     {
-     "name": "基金增仓",
-     "pct": -0.3
+     "name": "人形机器人",
+     "pct": 1.16
     }
    ]
   },
   {
-   "code": "002238",
-   "name": "天威视讯",
-   "price": 6.66,
-   "pct": 10.08,
-   "amt_yi": 0.4,
-   "turnover": 0.74248,
-   "g60": 5.21,
+   "code": "300017",
+   "name": "网宿科技",
+   "price": 18.76,
+   "pct": 1.02,
+   "amt_yi": 7.8,
+   "turnover": 1.73901,
+   "g60": 23.5,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 59,
    "parts": [
     40,
     0,
     15,
-    0
+    4
    ],
    "concepts": [
     {
-     "name": "昨日涨停",
-     "pct": 1.2
+     "name": "股权激励",
+     "pct": 0.17
     },
     {
-     "name": "昨日首板",
-     "pct": 1.04
-    }
-   ]
-  },
-  {
-   "code": "600536",
-   "name": "中国软件",
-   "price": 32.49,
-   "pct": 2.91,
-   "amt_yi": 0.4,
-   "turnover": 0.13835,
-   "g60": 1.72,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "昨日涨停",
-     "pct": 1.19
-    },
-    {
-     "name": "昨日首板",
-     "pct": 1.01
-    }
-   ]
-  },
-  {
-   "code": "688023",
-   "name": "安恒信息",
-   "price": 58.0,
-   "pct": 4.2,
-   "amt_yi": 0.4,
-   "turnover": 0.6376,
-   "g60": 23.96,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "昨日涨停",
-     "pct": 1.19
-    },
-    {
-     "name": "昨日首板",
-     "pct": 1.01
+     "name": "基金重仓",
+     "pct": 0.06
     }
    ]
   }
