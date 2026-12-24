@@ -4,11 +4,11 @@
   {
    "code": "688017",
    "name": "绿的谐波",
-   "price": 333.89,
-   "pct": 13.63,
-   "amt_yi": 50.9,
-   "turnover": 8.56964,
-   "g60": 16.38,
+   "price": 333.33,
+   "pct": 13.44,
+   "amt_yi": 55.0,
+   "turnover": 9.24415,
+   "g60": 16.18,
    "pe": null,
    "main_net": 0,
    "score": 70,
@@ -21,22 +21,22 @@
    "concepts": [
     {
      "name": "机器人执行器",
-     "pct": 5.98
+     "pct": 6.15
     },
     {
      "name": "减速器",
-     "pct": 5.56
+     "pct": 5.76
     }
    ]
   },
   {
    "code": "002050",
    "name": "三花智控",
-   "price": 36.08,
-   "pct": 5.13,
-   "amt_yi": 39.0,
-   "turnover": 2.94493,
-   "g60": 0.25,
+   "price": 36.04,
+   "pct": 5.01,
+   "amt_yi": 42.4,
+   "turnover": 3.19642,
+   "g60": 0.14,
    "pe": null,
    "main_net": 0,
    "score": 66,
@@ -49,22 +49,22 @@
    "concepts": [
     {
      "name": "机器人执行器",
-     "pct": 5.98
+     "pct": 6.15
     },
     {
      "name": "汽车热管理",
-     "pct": 2.18
+     "pct": 2.28
     }
    ]
   },
   {
    "code": "603893",
    "name": "瑞芯微",
-   "price": 234.21,
-   "pct": 2.34,
-   "amt_yi": 36.0,
-   "turnover": 3.63695,
-   "g60": 5.02,
+   "price": 235.46,
+   "pct": 2.89,
+   "amt_yi": 40.9,
+   "turnover": 4.1294,
+   "g60": 5.58,
    "pe": null,
    "main_net": 0,
    "score": 66,
@@ -77,22 +77,22 @@
    "concepts": [
     {
      "name": "人形机器人",
-     "pct": 3.73
+     "pct": 3.87
     },
     {
      "name": "物理AI",
-     "pct": 3.04
+     "pct": 3.1
     }
    ]
   },
   {
    "code": "002432",
    "name": "九安医疗",
-   "price": 67.06,
-   "pct": -3.99,
-   "amt_yi": 32.0,
-   "turnover": 10.22628,
-   "g60": 5.89,
+   "price": 68.9,
+   "pct": -1.36,
+   "amt_yi": 37.6,
+   "turnover": 11.96398,
+   "g60": 8.8,
    "pe": null,
    "main_net": 0,
    "score": 66,
@@ -105,11 +105,11 @@
    "concepts": [
     {
      "name": "新零售",
-     "pct": -1.45
+     "pct": -1.28
     },
     {
      "name": "中盘价值",
-     "pct": -0.34
+     "pct": -0.33
     }
    ]
   },
@@ -118,8 +118,8 @@
    "name": "拓普集团",
    "price": 53.55,
    "pct": 5.62,
-   "amt_yi": 27.6,
-   "turnover": 2.96131,
+   "amt_yi": 29.5,
+   "turnover": 3.16852,
    "g60": 16.69,
    "pe": null,
    "main_net": 0,
@@ -133,50 +133,22 @@
    "concepts": [
     {
      "name": "机器人执行器",
-     "pct": 5.97
+     "pct": 6.15
     },
     {
      "name": "人形机器人",
-     "pct": 3.72
-    }
-   ]
-  },
-  {
-   "code": "601360",
-   "name": "三六零",
-   "price": 9.11,
-   "pct": 6.18,
-   "amt_yi": 27.2,
-   "turnover": 4.32067,
-   "g60": 0.89,
-   "pe": null,
-   "main_net": 0,
-   "score": 66,
-   "parts": [
-    40,
-    0,
-    15,
-    11
-   ],
-   "concepts": [
-    {
-     "name": "横向通用软件",
-     "pct": 2.93
-    },
-    {
-     "name": "数据安全",
-     "pct": 2.41
+     "pct": 3.87
     }
    ]
   },
   {
    "code": "600036",
    "name": "招商银行",
-   "price": 43.58,
-   "pct": -0.77,
-   "amt_yi": 25.4,
-   "turnover": 0.28236,
-   "g60": 7.34,
+   "price": 43.65,
+   "pct": -0.61,
+   "amt_yi": 29.5,
+   "turnover": 0.32802,
+   "g60": 7.51,
    "pe": null,
    "main_net": 0,
    "score": 66,
@@ -189,22 +161,22 @@
    "concepts": [
     {
      "name": "大盘价值",
-     "pct": -0.6
+     "pct": -0.55
     },
     {
      "name": "银行Ⅱ",
-     "pct": -0.44
+     "pct": -0.42
     }
    ]
   },
   {
-   "code": "300953",
-   "name": "震裕科技",
-   "price": 120.02,
-   "pct": 17.66,
-   "amt_yi": 25.4,
-   "turnover": 12.48812,
-   "g60": 18.19,
+   "code": "601360",
+   "name": "三六零",
+   "price": 9.08,
+   "pct": 5.83,
+   "amt_yi": 29.2,
+   "turnover": 4.64386,
+   "g60": 0.55,
    "pe": null,
    "main_net": 0,
    "score": 66,
@@ -216,51 +188,23 @@
    ],
    "concepts": [
     {
-     "name": "人形机器人",
-     "pct": 3.72
+     "name": "横向通用软件",
+     "pct": 3.29
     },
     {
-     "name": "飞行汽车(eVTOL)",
-     "pct": 2.31
-    }
-   ]
-  },
-  {
-   "code": "300124",
-   "name": "汇川技术",
-   "price": 60.39,
-   "pct": 4.28,
-   "amt_yi": 25.1,
-   "turnover": 1.73567,
-   "g60": 14.55,
-   "pe": null,
-   "main_net": 0,
-   "score": 66,
-   "parts": [
-    40,
-    0,
-    15,
-    11
-   ],
-   "concepts": [
-    {
-     "name": "PLC概念",
-     "pct": 3.8
-    },
-    {
-     "name": "人形机器人",
-     "pct": 3.72
+     "name": "数据安全",
+     "pct": 2.67
     }
    ]
   },
   {
    "code": "300115",
    "name": "长盈精密",
-   "price": 29.0,
-   "pct": 4.92,
-   "amt_yi": 24.8,
-   "turnover": 6.3516,
-   "g60": 21.04,
+   "price": 29.05,
+   "pct": 5.1,
+   "amt_yi": 27.0,
+   "turnover": 6.92684,
+   "g60": 21.24,
    "pe": null,
    "main_net": 0,
    "score": 66,
@@ -273,22 +217,78 @@
    "concepts": [
     {
      "name": "机器人执行器",
-     "pct": 5.97
+     "pct": 6.15
     },
     {
      "name": "减速器",
-     "pct": 5.56
+     "pct": 5.76
+    }
+   ]
+  },
+  {
+   "code": "300124",
+   "name": "汇川技术",
+   "price": 60.19,
+   "pct": 3.94,
+   "amt_yi": 26.9,
+   "turnover": 1.86241,
+   "g60": 14.17,
+   "pe": null,
+   "main_net": 0,
+   "score": 66,
+   "parts": [
+    40,
+    0,
+    15,
+    11
+   ],
+   "concepts": [
+    {
+     "name": "人形机器人",
+     "pct": 3.87
+    },
+    {
+     "name": "PLC概念",
+     "pct": 3.75
+    }
+   ]
+  },
+  {
+   "code": "300953",
+   "name": "震裕科技",
+   "price": 120.12,
+   "pct": 17.75,
+   "amt_yi": 26.7,
+   "turnover": 13.13198,
+   "g60": 18.29,
+   "pe": null,
+   "main_net": 0,
+   "score": 66,
+   "parts": [
+    40,
+    0,
+    15,
+    11
+   ],
+   "concepts": [
+    {
+     "name": "人形机器人",
+     "pct": 3.87
+    },
+    {
+     "name": "飞行汽车(eVTOL)",
+     "pct": 2.35
     }
    ]
   },
   {
    "code": "603119",
    "name": "浙江荣泰",
-   "price": 73.29,
-   "pct": 5.0,
-   "amt_yi": 23.5,
-   "turnover": 6.78298,
-   "g60": 29.46,
+   "price": 72.7,
+   "pct": 4.15,
+   "amt_yi": 25.0,
+   "turnover": 7.23726,
+   "g60": 28.42,
    "pe": null,
    "main_net": 0,
    "score": 66,
@@ -301,22 +301,22 @@
    "concepts": [
     {
      "name": "人形机器人",
-     "pct": 3.72
+     "pct": 3.87
     },
     {
      "name": "其他汽车零部件",
-     "pct": 2.83
+     "pct": 2.89
     }
    ]
   },
   {
    "code": "000795",
    "name": "英洛华",
-   "price": 10.59,
-   "pct": 4.96,
-   "amt_yi": 20.1,
-   "turnover": 17.69548,
-   "g60": 27.28,
+   "price": 10.62,
+   "pct": 5.25,
+   "amt_yi": 21.9,
+   "turnover": 19.14771,
+   "g60": 27.64,
    "pe": null,
    "main_net": 0,
    "score": 66,
@@ -329,95 +329,95 @@
    "concepts": [
     {
      "name": "机器人执行器",
-     "pct": 5.95
+     "pct": 6.15
     },
     {
      "name": "减速器",
-     "pct": 5.56
+     "pct": 5.76
     }
    ]
   },
   {
    "code": "000559",
    "name": "万向钱潮",
-   "price": 12.51,
-   "pct": 7.84,
-   "amt_yi": 19.7,
-   "turnover": 4.79602,
-   "g60": 12.1,
+   "price": 12.49,
+   "pct": 7.67,
+   "amt_yi": 21.6,
+   "turnover": 5.23729,
+   "g60": 11.92,
    "pe": null,
    "main_net": 0,
-   "score": 62,
+   "score": 66,
    "parts": [
     40,
     0,
     15,
-    7
+    11
    ],
    "concepts": [
     {
      "name": "人形机器人",
-     "pct": 3.71
+     "pct": 3.87
     },
     {
      "name": "底盘与发动机系统",
-     "pct": 2.88
-    }
-   ]
-  },
-  {
-   "code": "300017",
-   "name": "网宿科技",
-   "price": 19.04,
-   "pct": 1.22,
-   "amt_yi": 18.3,
-   "turnover": 3.85775,
-   "g60": 24.28,
-   "pe": null,
-   "main_net": 0,
-   "score": 62,
-   "parts": [
-    40,
-    0,
-    15,
-    7
-   ],
-   "concepts": [
-    {
-     "name": "IPv6",
-     "pct": 2.25
-    },
-    {
-     "name": "网络安全",
-     "pct": 1.57
+     "pct": 3.06
     }
    ]
   },
   {
    "code": "000333",
    "name": "美的集团",
-   "price": 94.33,
-   "pct": -0.37,
-   "amt_yi": 17.5,
-   "turnover": 0.27448,
-   "g60": 14.38,
+   "price": 94.53,
+   "pct": -0.16,
+   "amt_yi": 20.6,
+   "turnover": 0.32326,
+   "g60": 14.62,
    "pe": null,
    "main_net": 0,
-   "score": 62,
+   "score": 66,
    "parts": [
     40,
     0,
     15,
-    7
+    11
    ],
    "concepts": [
     {
      "name": "白色家电",
-     "pct": -1.07
+     "pct": -1.04
     },
     {
-     "name": "超级品牌",
-     "pct": -1.05
+     "name": "空调",
+     "pct": -1.01
+    }
+   ]
+  },
+  {
+   "code": "300017",
+   "name": "网宿科技",
+   "price": 19.11,
+   "pct": 1.59,
+   "amt_yi": 20.6,
+   "turnover": 4.34568,
+   "g60": 24.74,
+   "pe": null,
+   "main_net": 0,
+   "score": 66,
+   "parts": [
+    40,
+    0,
+    15,
+    11
+   ],
+   "concepts": [
+    {
+     "name": "IPv6",
+     "pct": 2.32
+    },
+    {
+     "name": "网络安全",
+     "pct": 1.79
     }
    ]
   }
