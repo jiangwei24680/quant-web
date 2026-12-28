@@ -4,28 +4,28 @@
   {
    "code": "002439",
    "name": "启明星辰",
-   "price": 17.39,
-   "pct": -0.11,
-   "amt_yi": 6.8,
-   "turnover": 5.18752,
-   "g60": 21.18,
+   "price": 17.69,
+   "pct": 1.61,
+   "amt_yi": 22.8,
+   "turnover": 17.81398,
+   "g60": 23.28,
    "pe": null,
    "main_net": 0,
-   "score": 59,
+   "score": 66,
    "parts": [
     40,
     0,
     15,
-    4
+    11
    ],
    "concepts": [
     {
-     "name": "昨日龙虎榜",
-     "pct": -3.17
+     "name": "昨日首板",
+     "pct": 3.59
     },
     {
-     "name": "昨日高换手",
-     "pct": -2.34
+     "name": "横向通用软件",
+     "pct": 3.35
     }
    ]
   },
@@ -34,9 +34,233 @@
    "name": "天融信",
    "price": 9.32,
    "pct": 10.04,
-   "amt_yi": 5.3,
-   "turnover": 4.85649,
+   "amt_yi": 22.7,
+   "turnover": 21.04123,
    "g60": 28.02,
+   "pe": null,
+   "main_net": 0,
+   "score": 66,
+   "parts": [
+    40,
+    0,
+    15,
+    11
+   ],
+   "concepts": [
+    {
+     "name": "横向通用软件",
+     "pct": 3.29
+    },
+    {
+     "name": "VPN",
+     "pct": 2.46
+    }
+   ]
+  },
+  {
+   "code": "300454",
+   "name": "深信服",
+   "price": 170.55,
+   "pct": 3.99,
+   "amt_yi": 15.4,
+   "turnover": 3.12264,
+   "g60": 22.37,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "横向通用软件",
+     "pct": 3.28
+    },
+    {
+     "name": "VPN",
+     "pct": 2.47
+    }
+   ]
+  },
+  {
+   "code": "600111",
+   "name": "北方稀土",
+   "price": 36.45,
+   "pct": 1.22,
+   "amt_yi": 14.9,
+   "turnover": 1.12917,
+   "g60": 2.47,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "稀土",
+     "pct": 2.25
+    },
+    {
+     "name": "稀土永磁",
+     "pct": 0.94
+    }
+   ]
+  },
+  {
+   "code": "002104",
+   "name": "恒宝股份",
+   "price": 13.09,
+   "pct": -2.53,
+   "amt_yi": 13.5,
+   "turnover": 17.12937,
+   "g60": 28.21,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "昨日打二板以上表现",
+     "pct": -3.48
+    },
+    {
+     "name": "昨日龙虎榜",
+     "pct": -2.37
+    }
+   ]
+  },
+  {
+   "code": "600519",
+   "name": "贵州茅台",
+   "price": 1543.92,
+   "pct": 0.81,
+   "amt_yi": 12.2,
+   "turnover": 0.06324,
+   "g60": 24.12,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "乡村振兴",
+     "pct": 0.59
+    },
+    {
+     "name": "央国企改革",
+     "pct": 0.38
+    }
+   ]
+  },
+  {
+   "code": "601360",
+   "name": "三六零",
+   "price": 9.2,
+   "pct": 1.32,
+   "amt_yi": 11.0,
+   "turnover": 1.71114,
+   "g60": 2.79,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "横向通用软件",
+     "pct": 3.19
+    },
+    {
+     "name": "数据安全",
+     "pct": 1.85
+    }
+   ]
+  },
+  {
+   "code": "688017",
+   "name": "绿的谐波",
+   "price": 327.02,
+   "pct": 0.65,
+   "amt_yi": 10.8,
+   "turnover": 1.81267,
+   "g60": 19.08,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "工业母机",
+     "pct": 2.27
+    },
+    {
+     "name": "机器人执行器",
+     "pct": 1.27
+    }
+   ]
+  },
+  {
+   "code": "002432",
+   "name": "九安医疗",
+   "price": 63.79,
+   "pct": 2.57,
+   "amt_yi": 10.2,
+   "turnover": 3.48102,
+   "g60": 7.79,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "创投",
+     "pct": 0.33
+    },
+    {
+     "name": "数据要素",
+     "pct": 0.31
+    }
+   ]
+  },
+  {
+   "code": "002583",
+   "name": "海能达",
+   "price": 9.41,
+   "pct": -6.27,
+   "amt_yi": 7.9,
+   "turnover": 6.61071,
+   "g60": 11.23,
    "pe": null,
    "main_net": 0,
    "score": 59,
@@ -48,376 +272,152 @@
    ],
    "concepts": [
     {
-     "name": "昨日涨停",
-     "pct": 1.61
+     "name": "昨日龙虎榜",
+     "pct": -2.43
     },
     {
-     "name": "百日新高",
-     "pct": 0.13
+     "name": "昨日高换手",
+     "pct": -1.57
     }
    ]
   },
   {
-   "code": "002104",
-   "name": "恒宝股份",
-   "price": 13.12,
-   "pct": -2.31,
-   "amt_yi": 4.1,
-   "turnover": 5.12505,
-   "g60": 28.5,
+   "code": "603119",
+   "name": "浙江荣泰",
+   "price": 69.3,
+   "pct": -4.94,
+   "amt_yi": 7.5,
+   "turnover": 2.28706,
+   "g60": 28.38,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 59,
    "parts": [
     40,
     0,
     15,
-    0
+    4
+   ],
+   "concepts": [
+    {
+     "name": "基金重仓",
+     "pct": -0.51
+    },
+    {
+     "name": "汽车",
+     "pct": -0.4
+    }
+   ]
+  },
+  {
+   "code": "600036",
+   "name": "招商银行",
+   "price": 44.15,
+   "pct": 0.14,
+   "amt_yi": 7.5,
+   "turnover": 0.08227,
+   "g60": 8.64,
+   "pe": null,
+   "main_net": 0,
+   "score": 59,
+   "parts": [
+    40,
+    0,
+    15,
+    4
+   ],
+   "concepts": [
+    {
+     "name": "百日新高",
+     "pct": 0.81
+    },
+    {
+     "name": "近期新高",
+     "pct": 0.47
+    }
+   ]
+  },
+  {
+   "code": "002101",
+   "name": "广东鸿图",
+   "price": 10.08,
+   "pct": -5.44,
+   "amt_yi": 7.3,
+   "turnover": 10.34131,
+   "g60": 19.43,
+   "pe": null,
+   "main_net": 0,
+   "score": 59,
+   "parts": [
+    40,
+    0,
+    15,
+    4
    ],
    "concepts": [
     {
      "name": "昨日打二板以上表现",
-     "pct": -5.8
+     "pct": -4.05
     },
     {
      "name": "昨日龙虎榜",
-     "pct": -3.1
+     "pct": -2.47
     }
    ]
   },
   {
-   "code": "600120",
-   "name": "浙江东方",
-   "price": 5.25,
-   "pct": 10.06,
-   "amt_yi": 3.2,
-   "turnover": 1.83201,
-   "g60": 14.63,
+   "code": "300759",
+   "name": "康龙化成",
+   "price": 48.12,
+   "pct": 0.84,
+   "amt_yi": 7.1,
+   "turnover": 1.02161,
+   "g60": 11.57,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 59,
    "parts": [
     40,
     0,
     15,
-    0
+    4
    ],
    "concepts": [
     {
-     "name": "昨日首板",
-     "pct": 3.59
-    },
-    {
-     "name": "昨日涨停",
-     "pct": 1.66
-    }
-   ]
-  },
-  {
-   "code": "300454",
-   "name": "深信服",
-   "price": 169.35,
-   "pct": 3.26,
-   "amt_yi": 2.8,
-   "turnover": 0.57756,
-   "g60": 21.51,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "百日新高",
-     "pct": 0.23
-    },
-    {
-     "name": "社保新进",
-     "pct": 0.06
-    }
-   ]
-  },
-  {
-   "code": "002432",
-   "name": "九安医疗",
-   "price": 62.97,
-   "pct": 1.25,
-   "amt_yi": 2.1,
-   "turnover": 0.74981,
-   "g60": 6.4,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "中盘价值",
-     "pct": 0.46
-    },
-    {
-     "name": "医疗设备",
-     "pct": 0.33
-    }
-   ]
-  },
-  {
-   "code": "601360",
-   "name": "三六零",
-   "price": 9.2,
-   "pct": 1.32,
-   "amt_yi": 2.0,
-   "turnover": 0.30109,
-   "g60": 2.79,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "2026中报扭亏",
-     "pct": 0.2
-    },
-    {
-     "name": "消费电子概念",
-     "pct": 0.13
-    }
-   ]
-  },
-  {
-   "code": "002368",
-   "name": "太极股份",
-   "price": 16.2,
-   "pct": -10.0,
-   "amt_yi": 1.9,
-   "turnover": 1.80853,
-   "g60": 28.67,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "昨日高换手",
-     "pct": -2.32
-    },
-    {
-     "name": "财税数字化",
-     "pct": -1.53
-    }
-   ]
-  },
-  {
-   "code": "002292",
-   "name": "奥飞娱乐",
-   "price": 8.58,
-   "pct": 4.63,
-   "amt_yi": 1.8,
-   "turnover": 2.06329,
-   "g60": 0.35,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "小盘价值",
+     "name": "基金增仓",
      "pct": 0.32
     },
     {
-     "name": "2026中报预增",
-     "pct": 0.19
+     "name": "机构重仓",
+     "pct": 0.21
     }
    ]
   },
   {
    "code": "300748",
    "name": "金力永磁",
-   "price": 26.59,
-   "pct": 1.49,
-   "amt_yi": 1.6,
-   "turnover": 0.5414,
-   "g60": 10.33,
+   "price": 26.74,
+   "pct": 2.06,
+   "amt_yi": 6.9,
+   "turnover": 2.28874,
+   "g60": 10.95,
    "pe": null,
    "main_net": 0,
-   "score": 55,
+   "score": 59,
    "parts": [
     40,
     0,
     15,
-    0
+    4
    ],
    "concepts": [
     {
-     "name": "磁性材料",
-     "pct": 1.19
+     "name": "磁悬浮概念",
+     "pct": 1.12
     },
     {
-     "name": "稀土永磁",
-     "pct": 0.96
-    }
-   ]
-  },
-  {
-   "code": "002338",
-   "name": "奥普光电",
-   "price": 46.04,
-   "pct": -7.7,
-   "amt_yi": 1.1,
-   "turnover": 0.95836,
-   "g60": 5.43,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "昨日触板",
-     "pct": -2.17
-    },
-    {
-     "name": "昨日炸板",
-     "pct": -1.16
-    }
-   ]
-  },
-  {
-   "code": "688561",
-   "name": "奇安信",
-   "price": 31.33,
-   "pct": 0.13,
-   "amt_yi": 1.0,
-   "turnover": 0.46993,
-   "g60": 5.24,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "社保新进",
-     "pct": -0.03
-    },
-    {
-     "name": "参股新三板",
-     "pct": -0.05
-    }
-   ]
-  },
-  {
-   "code": "600868",
-   "name": "梅雁吉祥",
-   "price": 2.84,
-   "pct": 7.98,
-   "amt_yi": 1.0,
-   "turnover": 1.89235,
-   "g60": 4.03,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "昨日首板",
-     "pct": 3.69
-    },
-    {
-     "name": "昨日涨停",
-     "pct": 1.78
-    }
-   ]
-  },
-  {
-   "code": "300921",
-   "name": "南凌科技",
-   "price": 16.97,
-   "pct": -0.88,
-   "amt_yi": 1.0,
-   "turnover": 3.46629,
-   "g60": 8.5,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "昨日高换手",
-     "pct": -2.33
-    },
-    {
-     "name": "云计算",
-     "pct": -1.54
-    }
-   ]
-  },
-  {
-   "code": "002987",
-   "name": "京北方",
-   "price": 12.32,
-   "pct": -1.12,
-   "amt_yi": 0.9,
-   "turnover": 0.72149,
-   "g60": 17.33,
-   "pe": null,
-   "main_net": 0,
-   "score": 55,
-   "parts": [
-    40,
-    0,
-    15,
-    0
-   ],
-   "concepts": [
-    {
-     "name": "数字货币",
-     "pct": -1.74
-    },
-    {
-     "name": "电子身份证",
-     "pct": -1.63
+     "name": "风能",
+     "pct": 1.01
     }
    ]
   }
