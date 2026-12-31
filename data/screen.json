@@ -6,8 +6,8 @@
    "name": "三六零",
    "price": 11.04,
    "pct": 9.96,
-   "amt_yi": 39.3,
-   "turnover": 5.23483,
+   "amt_yi": 39.4,
+   "turnover": 5.23691,
    "g60": 27.34,
    "pe": null,
    "main_net": 0,
@@ -32,11 +32,11 @@
   {
    "code": "600519",
    "name": "贵州茅台",
-   "price": 1558.63,
-   "pct": -0.6,
-   "amt_yi": 24.2,
-   "turnover": 0.12382,
-   "g60": 24.12,
+   "price": 1557.25,
+   "pct": -0.69,
+   "amt_yi": 24.4,
+   "turnover": 0.12473,
+   "g60": 24.01,
    "pe": null,
    "main_net": 0,
    "score": 66,
@@ -60,11 +60,11 @@
   {
    "code": "601288",
    "name": "农业银行",
-   "price": 7.65,
-   "pct": -3.04,
-   "amt_yi": 22.9,
-   "turnover": 0.09266,
-   "g60": 8.97,
+   "price": 7.64,
+   "pct": -3.17,
+   "amt_yi": 23.1,
+   "turnover": 0.09364,
+   "g60": 8.83,
    "pe": null,
    "main_net": 0,
    "score": 66,
@@ -88,11 +88,11 @@
   {
    "code": "688017",
    "name": "绿的谐波",
-   "price": 322.3,
-   "pct": 5.5,
+   "price": 322.0,
+   "pct": 5.4,
    "amt_yi": 22.2,
-   "turnover": 3.79902,
-   "g60": 25.96,
+   "turnover": 3.80395,
+   "g60": 25.84,
    "pe": null,
    "main_net": 0,
    "score": 66,
@@ -116,19 +116,19 @@
   {
    "code": "600036",
    "name": "招商银行",
-   "price": 44.71,
-   "pct": -1.28,
-   "amt_yi": 19.6,
-   "turnover": 0.21165,
-   "g60": 7.19,
+   "price": 44.68,
+   "pct": -1.35,
+   "amt_yi": 20.0,
+   "turnover": 0.216,
+   "g60": 7.12,
    "pe": null,
    "main_net": 0,
-   "score": 62,
+   "score": 66,
    "parts": [
     40,
     0,
     15,
-    7
+    11
    ],
    "concepts": [
     {
@@ -146,8 +146,8 @@
    "name": "长江电力",
    "price": 31.0,
    "pct": -1.24,
-   "amt_yi": 18.2,
-   "turnover": 0.23993,
+   "amt_yi": 18.7,
+   "turnover": 0.24539,
    "g60": 7.27,
    "pe": null,
    "main_net": 0,
@@ -172,11 +172,11 @@
   {
    "code": "601318",
    "name": "中国平安",
-   "price": 56.32,
-   "pct": 0.18,
-   "amt_yi": 14.4,
-   "turnover": 0.24072,
-   "g60": 6.93,
+   "price": 56.28,
+   "pct": 0.11,
+   "amt_yi": 14.6,
+   "turnover": 0.24314,
+   "g60": 6.85,
    "pe": null,
    "main_net": 0,
    "score": 62,
@@ -228,11 +228,11 @@
   {
    "code": "600111",
    "name": "北方稀土",
-   "price": 36.4,
-   "pct": 0.89,
-   "amt_yi": 13.8,
-   "turnover": 1.06422,
-   "g60": 5.51,
+   "price": 36.32,
+   "pct": 0.67,
+   "amt_yi": 13.9,
+   "turnover": 1.07595,
+   "g60": 5.28,
    "pe": null,
    "main_net": 0,
    "score": 62,
@@ -287,7 +287,7 @@
    "price": 10.76,
    "pct": 10.02,
    "amt_yi": 12.4,
-   "turnover": 3.45373,
+   "turnover": 3.45701,
    "g60": 19.42,
    "pe": null,
    "main_net": 0,
@@ -306,6 +306,34 @@
     {
      "name": "软件开发",
      "pct": 6.21
+    }
+   ]
+  },
+  {
+   "code": "601328",
+   "name": "交通银行",
+   "price": 8.86,
+   "pct": -3.49,
+   "amt_yi": 12.0,
+   "turnover": 0.51326,
+   "g60": 13.15,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "国有大型银行Ⅲ",
+     "pct": -2.64
+    },
+    {
+     "name": "银行Ⅱ",
+     "pct": -1.57
     }
    ]
   },
@@ -362,34 +390,6 @@
     {
      "name": "移动支付",
      "pct": 4.56
-    }
-   ]
-  },
-  {
-   "code": "601328",
-   "name": "交通银行",
-   "price": 8.87,
-   "pct": -3.38,
-   "amt_yi": 11.8,
-   "turnover": 0.50446,
-   "g60": 13.28,
-   "pe": null,
-   "main_net": 0,
-   "score": 62,
-   "parts": [
-    40,
-    0,
-    15,
-    7
-   ],
-   "concepts": [
-    {
-     "name": "国有大型银行Ⅲ",
-     "pct": -2.64
-    },
-    {
-     "name": "银行Ⅱ",
-     "pct": -1.57
     }
    ]
   },
