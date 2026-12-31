@@ -6,8 +6,8 @@
    "name": "三六零",
    "price": 11.04,
    "pct": 9.96,
-   "amt_yi": 38.3,
-   "turnover": 5.10215,
+   "amt_yi": 38.9,
+   "turnover": 5.18389,
    "g60": 27.34,
    "pe": null,
    "main_net": 0,
@@ -21,78 +21,78 @@
    "concepts": [
     {
      "name": "横向通用软件",
-     "pct": 8.61
+     "pct": 10.08
     },
     {
      "name": "数据安全",
-     "pct": 6.34
+     "pct": 7.82
     }
    ]
   },
   {
    "code": "688017",
    "name": "绿的谐波",
-   "price": 324.0,
-   "pct": 6.06,
-   "amt_yi": 17.1,
-   "turnover": 2.94206,
-   "g60": 26.62,
+   "price": 325.13,
+   "pct": 6.43,
+   "amt_yi": 20.7,
+   "turnover": 3.55402,
+   "g60": 27.06,
    "pe": null,
    "main_net": 0,
-   "score": 62,
+   "score": 66,
    "parts": [
     40,
     0,
     15,
-    7
+    11
    ],
    "concepts": [
     {
      "name": "机器人执行器",
-     "pct": 2.31
+     "pct": 2.93
     },
     {
-     "name": "机器人",
-     "pct": 1.94
+     "name": "人形机器人",
+     "pct": 2.93
     }
    ]
   },
   {
    "code": "600519",
    "name": "贵州茅台",
-   "price": 1562.15,
-   "pct": -0.37,
-   "amt_yi": 15.5,
-   "turnover": 0.07943,
-   "g60": 24.4,
+   "price": 1558.43,
+   "pct": -0.61,
+   "amt_yi": 20.2,
+   "turnover": 0.10327,
+   "g60": 24.1,
    "pe": null,
    "main_net": 0,
-   "score": 62,
+   "score": 66,
    "parts": [
     40,
     0,
     15,
-    7
+    11
    ],
    "concepts": [
     {
      "name": "超级品牌",
-     "pct": -0.46
+     "pct": -0.49
     },
     {
-     "name": "食品饮料",
-     "pct": -0.45
+     "name": "消费风格",
+     "pct": -0.1
     }
    ]
   },
   {
    "code": "601288",
    "name": "农业银行",
-   "price": 7.68,
-   "pct": -2.66,
-   "amt_yi": 14.9,
-   "turnover": 0.06005,
-   "g60": 9.4,
+   "price": 7.65,
+   "pct": -3.04,
+   "amt_yi": 19.6,
+   "turnover": 0.07947,
+   "g60": 8.97,
    "pe": null,
    "main_net": 0,
    "score": 62,
@@ -105,22 +105,22 @@
    "concepts": [
     {
      "name": "国有大型银行Ⅲ",
-     "pct": -1.7
+     "pct": -2.36
     },
     {
      "name": "银行Ⅱ",
-     "pct": -1.14
+     "pct": -1.42
     }
    ]
   },
   {
    "code": "600900",
    "name": "长江电力",
-   "price": 31.1,
-   "pct": -0.92,
-   "amt_yi": 13.9,
-   "turnover": 0.18227,
-   "g60": 7.61,
+   "price": 31.03,
+   "pct": -1.15,
+   "amt_yi": 16.6,
+   "turnover": 0.21793,
+   "g60": 7.37,
    "pe": null,
    "main_net": 0,
    "score": 62,
@@ -133,22 +133,22 @@
    "concepts": [
     {
      "name": "水力发电",
-     "pct": -0.32
+     "pct": -0.2
     },
     {
      "name": "保险重仓",
-     "pct": -0.29
+     "pct": 0.07
     }
    ]
   },
   {
    "code": "600036",
    "name": "招商银行",
-   "price": 44.78,
-   "pct": -1.13,
-   "amt_yi": 12.2,
-   "turnover": 0.13114,
-   "g60": 7.36,
+   "price": 44.83,
+   "pct": -1.02,
+   "amt_yi": 16.2,
+   "turnover": 0.17426,
+   "g60": 7.48,
    "pe": null,
    "main_net": 0,
    "score": 62,
@@ -161,11 +161,39 @@
    "concepts": [
     {
      "name": "银行Ⅱ",
-     "pct": -1.12
+     "pct": -1.45
     },
     {
      "name": "银行",
-     "pct": -1.12
+     "pct": -1.45
+    }
+   ]
+  },
+  {
+   "code": "002104",
+   "name": "恒宝股份",
+   "price": 12.29,
+   "pct": 5.13,
+   "amt_yi": 12.7,
+   "turnover": 17.22622,
+   "g60": 23.02,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "数据安全",
+     "pct": 7.79
+    },
+    {
+     "name": "电子身份证",
+     "pct": 7.77
     }
    ]
   },
@@ -174,8 +202,8 @@
    "name": "用友网络",
    "price": 10.76,
    "pct": 10.02,
-   "amt_yi": 11.5,
-   "turnover": 3.21462,
+   "amt_yi": 12.1,
+   "turnover": 3.37496,
    "g60": 19.42,
    "pe": null,
    "main_net": 0,
@@ -189,22 +217,22 @@
    "concepts": [
     {
      "name": "横向通用软件",
-     "pct": 8.62
+     "pct": 10.06
     },
     {
      "name": "软件开发",
-     "pct": 5.74
+     "pct": 6.96
     }
    ]
   },
   {
-   "code": "002104",
-   "name": "恒宝股份",
-   "price": 12.31,
-   "pct": 5.3,
-   "amt_yi": 11.5,
-   "turnover": 15.57727,
-   "g60": 23.22,
+   "code": "000333",
+   "name": "美的集团",
+   "price": 94.34,
+   "pct": -0.91,
+   "amt_yi": 11.9,
+   "turnover": 0.18598,
+   "g60": 15.41,
    "pe": null,
    "main_net": 0,
    "score": 62,
@@ -216,208 +244,180 @@
    ],
    "concepts": [
     {
-     "name": "数据安全",
-     "pct": 6.38
+     "name": "空调",
+     "pct": -0.63
     },
     {
-     "name": "电子身份证",
-     "pct": 6.26
-    }
-   ]
-  },
-  {
-   "code": "002439",
-   "name": "启明星辰",
-   "price": 22.34,
-   "pct": 4.88,
-   "amt_yi": 37.4,
-   "turnover": 23.71448,
-   "g60": 56.55,
-   "pe": null,
-   "main_net": 0,
-   "score": 61,
-   "parts": [
-    40,
-    0,
-    10,
-    11
-   ],
-   "concepts": [
-    {
-     "name": "横向通用软件",
-     "pct": 8.62
-    },
-    {
-     "name": "数据安全",
-     "pct": 6.39
-    }
-   ]
-  },
-  {
-   "code": "300454",
-   "name": "深信服",
-   "price": 192.01,
-   "pct": 7.81,
-   "amt_yi": 25.4,
-   "turnover": 4.71405,
-   "g60": 50.13,
-   "pe": null,
-   "main_net": 0,
-   "score": 61,
-   "parts": [
-    40,
-    0,
-    10,
-    11
-   ],
-   "concepts": [
-    {
-     "name": "横向通用软件",
-     "pct": 8.62
-    },
-    {
-     "name": "VPN",
-     "pct": 5.82
-    }
-   ]
-  },
-  {
-   "code": "300017",
-   "name": "网宿科技",
-   "price": 21.03,
-   "pct": 7.79,
-   "amt_yi": 22.8,
-   "turnover": 4.45138,
-   "g60": 51.95,
-   "pe": null,
-   "main_net": 0,
-   "score": 61,
-   "parts": [
-    40,
-    0,
-    10,
-    11
-   ],
-   "concepts": [
-    {
-     "name": "网络安全",
-     "pct": 5.53
-    },
-    {
-     "name": "华为鲲鹏",
-     "pct": 5.29
-    }
-   ]
-  },
-  {
-   "code": "002474",
-   "name": "榕基软件",
-   "price": 7.74,
-   "pct": 1.84,
-   "amt_yi": 9.9,
-   "turnover": 24.09739,
-   "g60": 23.84,
-   "pe": null,
-   "main_net": 0,
-   "score": 59,
-   "parts": [
-    40,
-    0,
-    15,
-    4
-   ],
-   "concepts": [
-    {
-     "name": "网络安全",
-     "pct": 5.54
-    },
-    {
-     "name": "华为鲲鹏",
-     "pct": 5.31
-    }
-   ]
-  },
-  {
-   "code": "300170",
-   "name": "汉得信息",
-   "price": 15.01,
-   "pct": 7.14,
-   "amt_yi": 8.6,
-   "turnover": 5.86013,
-   "g60": 2.74,
-   "pe": null,
-   "main_net": 0,
-   "score": 59,
-   "parts": [
-    40,
-    0,
-    15,
-    4
-   ],
-   "concepts": [
-    {
-     "name": "数字水印",
-     "pct": 5.76
-    },
-    {
-     "name": "财税数字化",
-     "pct": 5.16
-    }
-   ]
-  },
-  {
-   "code": "601318",
-   "name": "中国平安",
-   "price": 56.2,
-   "pct": -0.04,
-   "amt_yi": 8.5,
-   "turnover": 0.14172,
-   "g60": 6.7,
-   "pe": null,
-   "main_net": 0,
-   "score": 59,
-   "parts": [
-    40,
-    0,
-    15,
-    4
-   ],
-   "concepts": [
-    {
-     "name": "金融地产风格",
-     "pct": -0.44
-    },
-    {
-     "name": "大盘价值",
-     "pct": -0.17
+     "name": "超级品牌",
+     "pct": -0.49
     }
    ]
   },
   {
    "code": "002850",
    "name": "科达利",
-   "price": 185.66,
-   "pct": 6.7,
-   "amt_yi": 8.5,
-   "turnover": 2.24605,
-   "g60": 20.64,
+   "price": 187.76,
+   "pct": 7.91,
+   "amt_yi": 11.5,
+   "turnover": 3.02241,
+   "g60": 22.0,
    "pe": null,
    "main_net": 0,
-   "score": 59,
+   "score": 62,
    "parts": [
     40,
     0,
     15,
-    4
+    7
    ],
    "concepts": [
     {
      "name": "人形机器人",
-     "pct": 1.94
+     "pct": 2.86
     },
     {
      "name": "机器人概念",
-     "pct": 1.37
+     "pct": 2.35
+    }
+   ]
+  },
+  {
+   "code": "601318",
+   "name": "中国平安",
+   "price": 56.13,
+   "pct": -0.16,
+   "amt_yi": 11.3,
+   "turnover": 0.18874,
+   "g60": 6.57,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "金融地产风格",
+     "pct": -0.08
+    },
+    {
+     "name": "保险Ⅱ",
+     "pct": -0.05
+    }
+   ]
+  },
+  {
+   "code": "002474",
+   "name": "榕基软件",
+   "price": 7.84,
+   "pct": 3.16,
+   "amt_yi": 11.1,
+   "turnover": 27.02747,
+   "g60": 25.44,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "网络安全",
+     "pct": 6.83
+    },
+    {
+     "name": "华为鲲鹏",
+     "pct": 6.51
+    }
+   ]
+  },
+  {
+   "code": "002049",
+   "name": "紫光国微",
+   "price": 56.54,
+   "pct": 6.08,
+   "amt_yi": 10.7,
+   "turnover": 2.29696,
+   "g60": 0.71,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "数字货币",
+     "pct": 6.35
+    },
+    {
+     "name": "移动支付",
+     "pct": 4.91
+    }
+   ]
+  },
+  {
+   "code": "002292",
+   "name": "奥飞娱乐",
+   "price": 8.91,
+   "pct": 10.0,
+   "amt_yi": 10.6,
+   "turnover": 12.09778,
+   "g60": 6.07,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "ChatGPT概念",
+     "pct": 4.32
+    },
+    {
+     "name": "人工智能",
+     "pct": 3.56
+    }
+   ]
+  },
+  {
+   "code": "300170",
+   "name": "汉得信息",
+   "price": 15.05,
+   "pct": 7.42,
+   "amt_yi": 10.4,
+   "turnover": 7.08061,
+   "g60": 3.01,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": [
+    {
+     "name": "数字水印",
+     "pct": 6.53
+    },
+    {
+     "name": "财税数字化",
+     "pct": 6.17
     }
    ]
   }
