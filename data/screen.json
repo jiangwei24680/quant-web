@@ -6,8 +6,8 @@
    "name": "三六零",
    "price": 11.04,
    "pct": 9.96,
-   "amt_yi": 39.4,
-   "turnover": 5.23691,
+   "amt_yi": 40.1,
+   "turnover": 5.33346,
    "g60": 27.34,
    "pe": null,
    "main_net": 0,
@@ -21,22 +21,22 @@
    "concepts": [
     {
      "name": "横向通用软件",
-     "pct": 9.79
+     "pct": 10.03
     },
     {
      "name": "数据安全",
-     "pct": 7.53
+     "pct": 7.71
     }
    ]
   },
   {
    "code": "600519",
    "name": "贵州茅台",
-   "price": 1557.25,
-   "pct": -0.69,
-   "amt_yi": 24.4,
-   "turnover": 0.12473,
-   "g60": 24.01,
+   "price": 1562.06,
+   "pct": -0.38,
+   "amt_yi": 27.5,
+   "turnover": 0.14057,
+   "g60": 24.39,
    "pe": null,
    "main_net": 0,
    "score": 66,
@@ -49,22 +49,22 @@
    "concepts": [
     {
      "name": "超级品牌",
-     "pct": -0.53
+     "pct": -0.37
     },
     {
-     "name": "白酒Ⅱ",
-     "pct": -0.29
+     "name": "食品饮料",
+     "pct": -0.18
     }
    ]
   },
   {
    "code": "601288",
    "name": "农业银行",
-   "price": 7.64,
-   "pct": -3.17,
-   "amt_yi": 23.1,
-   "turnover": 0.09364,
-   "g60": 8.83,
+   "price": 7.69,
+   "pct": -2.53,
+   "amt_yi": 25.4,
+   "turnover": 0.10303,
+   "g60": 9.54,
    "pe": null,
    "main_net": 0,
    "score": 66,
@@ -77,22 +77,22 @@
    "concepts": [
     {
      "name": "国有大型银行Ⅲ",
-     "pct": -2.26
+     "pct": -2.21
     },
     {
      "name": "银行Ⅱ",
-     "pct": -1.36
+     "pct": -1.31
     }
    ]
   },
   {
    "code": "688017",
    "name": "绿的谐波",
-   "price": 322.0,
-   "pct": 5.4,
-   "amt_yi": 22.2,
-   "turnover": 3.80395,
-   "g60": 25.84,
+   "price": 324.33,
+   "pct": 6.16,
+   "amt_yi": 25.0,
+   "turnover": 4.28195,
+   "g60": 26.75,
    "pe": null,
    "main_net": 0,
    "score": 66,
@@ -104,23 +104,23 @@
    ],
    "concepts": [
     {
-     "name": "高市盈率",
-     "pct": 1.91
+     "name": "机器人执行器",
+     "pct": 2.87
     },
     {
      "name": "人形机器人",
-     "pct": 1.88
+     "pct": 2.43
     }
    ]
   },
   {
    "code": "600036",
    "name": "招商银行",
-   "price": 44.68,
-   "pct": -1.35,
-   "amt_yi": 20.0,
-   "turnover": 0.216,
-   "g60": 7.12,
+   "price": 44.84,
+   "pct": -0.99,
+   "amt_yi": 23.6,
+   "turnover": 0.2552,
+   "g60": 7.5,
    "pe": null,
    "main_net": 0,
    "score": 66,
@@ -133,50 +133,106 @@
    "concepts": [
     {
      "name": "银行Ⅱ",
-     "pct": -1.34
+     "pct": -1.36
     },
     {
      "name": "银行",
-     "pct": -1.34
+     "pct": -1.36
+    }
+   ]
+  },
+  {
+   "code": "000333",
+   "name": "美的集团",
+   "price": 94.2,
+   "pct": -1.06,
+   "amt_yi": 22.1,
+   "turnover": 0.34612,
+   "g60": 15.24,
+   "pe": null,
+   "main_net": 0,
+   "score": 66,
+   "parts": [
+    40,
+    0,
+    15,
+    11
+   ],
+   "concepts": [
+    {
+     "name": "空调",
+     "pct": -0.94
+    },
+    {
+     "name": "超级品牌",
+     "pct": -0.38
     }
    ]
   },
   {
    "code": "600900",
    "name": "长江电力",
-   "price": 31.0,
-   "pct": -1.24,
-   "amt_yi": 18.7,
-   "turnover": 0.24539,
-   "g60": 7.27,
+   "price": 31.11,
+   "pct": -0.89,
+   "amt_yi": 20.4,
+   "turnover": 0.26889,
+   "g60": 7.65,
    "pe": null,
    "main_net": 0,
-   "score": 62,
+   "score": 66,
    "parts": [
     40,
     0,
     15,
-    7
+    11
    ],
    "concepts": [
     {
      "name": "水力发电",
-     "pct": -0.29
+     "pct": -0.36
     },
     {
      "name": "保险重仓",
-     "pct": -0.11
+     "pct": -0.26
+    }
+   ]
+  },
+  {
+   "code": "002439",
+   "name": "启明星辰",
+   "price": 22.73,
+   "pct": 6.71,
+   "amt_yi": 51.3,
+   "turnover": 32.20303,
+   "g60": 59.29,
+   "pe": null,
+   "main_net": 0,
+   "score": 65,
+   "parts": [
+    40,
+    0,
+    10,
+    15
+   ],
+   "concepts": [
+    {
+     "name": "横向通用软件",
+     "pct": 10.02
+    },
+    {
+     "name": "VPN",
+     "pct": 8.11
     }
    ]
   },
   {
    "code": "601318",
    "name": "中国平安",
-   "price": 56.28,
-   "pct": 0.11,
-   "amt_yi": 14.6,
-   "turnover": 0.24314,
-   "g60": 6.85,
+   "price": 56.47,
+   "pct": 0.44,
+   "amt_yi": 18.7,
+   "turnover": 0.31076,
+   "g60": 7.21,
    "pe": null,
    "main_net": 0,
    "score": 62,
@@ -189,50 +245,22 @@
    "concepts": [
     {
      "name": "区块链",
-     "pct": 3.23
+     "pct": 3.15
     },
     {
      "name": "智能医疗",
-     "pct": 2.48
-    }
-   ]
-  },
-  {
-   "code": "002104",
-   "name": "恒宝股份",
-   "price": 12.41,
-   "pct": 6.16,
-   "amt_yi": 14.2,
-   "turnover": 19.2433,
-   "g60": 24.22,
-   "pe": null,
-   "main_net": 0,
-   "score": 62,
-   "parts": [
-    40,
-    0,
-    15,
-    7
-   ],
-   "concepts": [
-    {
-     "name": "数据安全",
-     "pct": 7.58
-    },
-    {
-     "name": "电子身份证",
-     "pct": 7.38
+     "pct": 2.35
     }
    ]
   },
   {
    "code": "600111",
    "name": "北方稀土",
-   "price": 36.32,
-   "pct": 0.67,
-   "amt_yi": 13.9,
-   "turnover": 1.07595,
-   "g60": 5.28,
+   "price": 36.05,
+   "pct": -0.08,
+   "amt_yi": 15.6,
+   "turnover": 1.19988,
+   "g60": 4.49,
    "pe": null,
    "main_net": 0,
    "score": 62,
@@ -244,23 +272,42 @@
    ],
    "concepts": [
     {
-     "name": "稀缺资源",
-     "pct": 2.01
+     "name": "稀土",
+     "pct": -1.29
     },
     {
-     "name": "有色金属",
-     "pct": 1.92
+     "name": "稀土永磁",
+     "pct": -0.54
     }
    ]
   },
   {
+   "code": "002104",
+   "name": "恒宝股份",
+   "price": 12.17,
+   "pct": 4.11,
+   "amt_yi": 15.2,
+   "turnover": 20.60441,
+   "g60": 21.82,
+   "pe": null,
+   "main_net": 0,
+   "score": 62,
+   "parts": [
+    40,
+    0,
+    15,
+    7
+   ],
+   "concepts": []
+  },
+  {
    "code": "002850",
    "name": "科达利",
-   "price": 185.32,
-   "pct": 6.51,
-   "amt_yi": 13.2,
-   "turnover": 3.442,
-   "g60": 20.42,
+   "price": 187.6,
+   "pct": 7.82,
+   "amt_yi": 14.4,
+   "turnover": 3.76361,
+   "g60": 21.9,
    "pe": null,
    "main_net": 0,
    "score": 62,
@@ -273,50 +320,22 @@
    "concepts": [
     {
      "name": "人形机器人",
-     "pct": 1.89
+     "pct": 2.43
     },
     {
      "name": "社保新进",
-     "pct": 1.72
-    }
-   ]
-  },
-  {
-   "code": "600588",
-   "name": "用友网络",
-   "price": 10.76,
-   "pct": 10.02,
-   "amt_yi": 12.4,
-   "turnover": 3.45701,
-   "g60": 19.42,
-   "pe": null,
-   "main_net": 0,
-   "score": 62,
-   "parts": [
-    40,
-    0,
-    15,
-    7
-   ],
-   "concepts": [
-    {
-     "name": "横向通用软件",
-     "pct": 9.91
-    },
-    {
-     "name": "软件开发",
-     "pct": 6.48
+     "pct": 2.0
     }
    ]
   },
   {
    "code": "601328",
    "name": "交通银行",
-   "price": 8.86,
-   "pct": -3.49,
-   "amt_yi": 12.0,
-   "turnover": 0.51326,
-   "g60": 13.15,
+   "price": 8.92,
+   "pct": -2.83,
+   "amt_yi": 14.0,
+   "turnover": 0.59691,
+   "g60": 13.92,
    "pe": null,
    "main_net": 0,
    "score": 62,
@@ -329,11 +348,11 @@
    "concepts": [
     {
      "name": "国有大型银行Ⅲ",
-     "pct": -2.23
+     "pct": -2.21
     },
     {
      "name": "银行Ⅱ",
-     "pct": -1.34
+     "pct": -1.4
     }
    ]
   },
@@ -342,8 +361,8 @@
    "name": "榕基软件",
    "price": 7.89,
    "pct": 3.82,
-   "amt_yi": 12.0,
-   "turnover": 29.14664,
+   "amt_yi": 13.8,
+   "turnover": 33.18515,
    "g60": 26.24,
    "pe": null,
    "main_net": 0,
@@ -357,22 +376,22 @@
    "concepts": [
     {
      "name": "网络安全",
-     "pct": 6.5
+     "pct": 6.57
     },
     {
      "name": "华为鲲鹏",
-     "pct": 5.97
+     "pct": 6.0
     }
    ]
   },
   {
-   "code": "002049",
-   "name": "紫光国微",
-   "price": 56.34,
-   "pct": 5.7,
-   "amt_yi": 11.9,
-   "turnover": 2.54989,
-   "g60": 0.36,
+   "code": "601166",
+   "name": "兴业银行",
+   "price": 20.25,
+   "pct": -1.79,
+   "amt_yi": 12.9,
+   "turnover": 0.29965,
+   "g60": 11.02,
    "pe": null,
    "main_net": 0,
    "score": 62,
@@ -384,40 +403,12 @@
    ],
    "concepts": [
     {
-     "name": "数字货币",
-     "pct": 6.08
+     "name": "银行Ⅱ",
+     "pct": -1.41
     },
     {
-     "name": "移动支付",
-     "pct": 4.6
-    }
-   ]
-  },
-  {
-   "code": "002292",
-   "name": "奥飞娱乐",
-   "price": 8.91,
-   "pct": 10.0,
-   "amt_yi": 11.5,
-   "turnover": 13.07645,
-   "g60": 6.07,
-   "pe": null,
-   "main_net": 0,
-   "score": 62,
-   "parts": [
-    40,
-    0,
-    15,
-    7
-   ],
-   "concepts": [
-    {
-     "name": "ChatGPT概念",
-     "pct": 3.62
-    },
-    {
-     "name": "人工智能",
-     "pct": 3.0
+     "name": "银行",
+     "pct": -1.41
     }
    ]
   }
